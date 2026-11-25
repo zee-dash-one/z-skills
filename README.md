@@ -4,6 +4,8 @@ Biblioteca de skills do ecossistema de bots do Hil (Z-ONE). Cada pasta tem um `S
 
 Esta cópia versionada é a referência. Cada skill usada pelos bots aponta para o arquivo correspondente aqui.
 
+**Para escolher o que usar em uma tarefa, comece pelo [Catálogo por tarefa](CATALOGO.md)**: ele agrupa skills e fluxos com links para os arquivos canônicos. A tabela abaixo é o inventário por categoria. Quem não tem o catálogo à mão usa a skill [`escolher-skills`](operacao/escolher-skills/SKILL.md), com o mapa curto e as regras de decisão.
+
 **Como chegam aos bots.** Para os cérebros do CUBU (o Six, depois o da esposa), `z-server-01/scripts/cubu-chat-bot/cubu-brain-extras.py <container> [--box]` copia as skills, instala os fluxos (`fluxos/`) e **desliga as skills padrão do Hermes que mandam rodar comandos** (lista `NEEDS_TERMINAL`: o cérebro do CUBU não tem terminal; ex.: `google-workspace`). Esse script recusa as MALICEs; as skills do navegador das MALICEs vêm de `z-server-01/scripts/hermes/box-tools/skills/`. **Regras para escrever skills e fluxos:** curtas e só com o que o bot precisa; nomes e textos **sem o prefixo `cubu-`** (o filtro de saída do Thalamus os troca por "[detalhe interno omitido]"); assunto de ferramenta ou site fica só como skill, nunca no `SOUL.md`; nunca coloque senha, chave ou dado pessoal; a descrição (`description`) é o que faz o bot chamar a skill.
 
 ## Estrutura
@@ -50,6 +52,8 @@ Esta cópia versionada é a referência. Cada skill usada pelos bots aponta para
 | `operacao` | [meus-arquivos](operacao/meus-arquivos/SKILL.md) | Use para guardar, ler, editar ou mostrar arquivos do usuario (relatorios, textos, imagens baixadas, prints) e para enviar imagem ou arquivo no chat. |
 | `operacao` | [criar-fluxo](operacao/criar-fluxo/SKILL.md) | Use quando o usuario pedir para criar, mudar, listar ou apagar um fluxo de trabalho (receita passo a passo), ou quando uma tarefa se repetir e valer virar fluxo. |
 | `operacao` | [senhas-no-cofre](operacao/senhas-no-cofre/SKILL.md) | Use para entrar em sites com e-mail, usuario, senha ou codigo 2FA do usuario sem ver nem pedir esses valores: caixa de texto no chat, cofre e digitacao direta no campo. |
+| `operacao` | [escolher-skills](operacao/escolher-skills/SKILL.md) | Use quando a tarefa tem várias etapas e o agente precisa decidir quais skills e fluxos usar; traz o mapa curto por tipo de tarefa e aponta o catálogo completo. |
+| `operacao` | [perfil-da-pessoa](operacao/perfil-da-pessoa/SKILL.md) | Use para ler ou manter a bio da pessoa (texto sobre quem ela é, no perfil dela no app) conforme se aprende coisas duráveis sobre ela. |
 | `operacao` | [ponte-humana](operacao/ponte-humana/SKILL.md) | Use sempre que o Hil pedir algo que outro bot do ecossistema vai executar, incluindo regras ou tarefas novas nos projetos: como a Malfoyd... |
 | `projetos/devotio` | [devotio-decisao-reformada](projetos/devotio/devotio-decisao-reformada/SKILL.md) | Use sempre que for decidir ou propor uma funcionalidade, uma permissão ou um papel no Devotio (quem pode o quê, quem lidera, se algo muda... |
 | `projetos/devotio` | [devotio-valores-nao-changelog](projetos/devotio/devotio-valores-nao-changelog/SKILL.md) | Use ao escrever conteúdo institucional de um produto (ex.: Instagram e página LinkedIn do Devotio) sobre uma mudança ou funcionalidade no... |
