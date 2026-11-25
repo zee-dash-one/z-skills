@@ -21,6 +21,10 @@ Esta cópia versionada é a referência. Cada skill usada pelos bots aponta para
 | `conteudo/escrita` | [dialectical-vector](conteudo/escrita/dialectical-vector/SKILL.md) | Função 40/60 de reescrita técnica: refração comportamental (nostalgia) vs. gravidade sistêmica (competência). |
 | `conteudo/escrita` | [prompt-builder](conteudo/escrita/prompt-builder/SKILL.md) | Use when writing, refining or testing a prompt or system prompt for another LLM or agent to use (not media generation). |
 | `conteudo/escrita` | [writer-groq-routing](conteudo/escrita/writer-groq-routing/SKILL.md) | Use when writing copy, drafts, titles, threads, or transcripts via Groq, OpenRouter free, or SambaNova (Writer operator or any bot follow... |
+| `conteudo/escrita` | [resumo-noticias](conteudo/escrita/resumo-noticias/SKILL.md) | Use sempre que for escrever ou revisar resumo de notícia curta (manchete, card, boletim): 3–5 frases com fonte e data, tom calmo e sem número inventado. |
+| `conteudo/escrita` | [desmistificacao-noticias](conteudo/escrita/desmistificacao-noticias/SKILL.md) | Use ao escrever o campo "Desmistificação" de notícia com número parcial, suspeita ou recomendação que virou boato; corrige o erro e limita o escopo sem alarme. |
+| `conteudo/escrita` | [tecnicas-acoes-noticias](conteudo/escrita/tecnicas-acoes-noticias/SKILL.md) | Use ao escrever "O que fazer" de notícia de serviço: 2–5 passos verificáveis, com canal oficial preservado e sem conselho de saúde ou investimento. |
+| `conteudo/escrita` | [qualidade-noticias](conteudo/escrita/qualidade-noticias/SKILL.md) | Use quando o usuário pedir nota por notícia antes de publicar (ex.: 9,8/10); roda a rubrica de 10 critérios com o avaliador incluído e aponta o critério a corrigir. |
 | `conteudo/localizacao` | [localizar-ptbr-en](conteudo/localizacao/localizar-ptbr-en/SKILL.md) | Localiza textos de português brasileiro para inglês americano natural, com compreensão obrigatória do contexto global, local e técnico-na... |
 | `conteudo/localizacao` | [reforco-localizacao-en](conteudo/localizacao/reforco-localizacao-en/SKILL.md) | Second, mandatory step of every pt-BR to English localization: independent native-English editorial review of a COMPLETED English article... |
 | `engenharia` | [estrutura-projeto-agentes](engenharia/estrutura-projeto-agentes/SKILL.md) | Use sempre que for criar, organizar ou orientar tarefas num projeto local para o Cursor ou outro agente de código: garante AGENTS.md na r... |
@@ -67,6 +71,10 @@ trabalho**, onde o usuario liga e desliga cada um.
 | [Escrever post para redes sociais](fluxos/post-redes-sociais.md) | post ou legenda |
 | [Escrever e-mail profissional](fluxos/email-profissional.md) | e-mail ou mensagem formal |
 | [Resumir e organizar um texto](fluxos/resumir-e-organizar-texto.md) | resumo, topicos, lista de tarefas |
+| [Resumir notícia com fonte e data](fluxos/resumir-noticia.md) | resumo, manchete ou card de notícia checada |
+| [Escrever a desmistificação de uma notícia](fluxos/escrever-desmistificacao.md) | explicar o que um dado não quer dizer, sem alarme |
+| [Definir o que fazer na notícia](fluxos/definir-acoes-da-noticia.md) | ações práticas e técnicas a aplicar no texto |
+| [Avaliar notícias antes de publicar](fluxos/avaliar-noticias-antes-de-publicar.md) | nota por notícia, meta 9,8, e tabela final antes do ar |
 | [Entrar numa conta Google](fluxos/entrar-no-google.md) | login no Google com e-mail e senha pelo cofre (sem o bot ver) |
 | [Ler e resumir meus e-mails (Gmail)](fluxos/gmail.md) | ver, procurar, resumir ou responder e-mails pelo navegador do Computador; so le por padrao e pede confirmacao antes de enviar ou apagar |
 | [Ver e organizar minha agenda (Google Agenda)](fluxos/google-agenda.md) | agenda, compromissos, horarios livres; criar ou mudar so com confirmacao, sem convidados |
