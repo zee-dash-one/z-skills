@@ -12,6 +12,10 @@ Escreve ou reescreve a abertura (1ª frase, 1º e 2º parágrafos) de artigo lon
 
 Escreve, revisa ou reescreve artigos longos para LinkedIn Artigos, Medium e blogs, em pt-BR ou inglês, em fases: artigo pronto, abertura com a abertura-forte (padrão) e humanização com a humanizacao-textual.
 
+**[desmistificacao-noticias](desmistificacao-noticias/SKILL.md)**
+
+Escreve ou revisa o campo "Desmistificação" de uma notícia (especialmente no Reserva em Dia) quando a manchete traz número parcial, suspeita ou recomendação que virou boato; corrige a interpretação errada com tom calmo, sem inventar fato.
+
 **[dialectical-vector](dialectical-vector/SKILL.md)**
 
 Framework genérico de engenharia de prosa para controlar a densidade estilística, a complexidade técnica e a transição narrativa por vetores de força.
@@ -32,6 +36,14 @@ Engenharia de prosa focada em lastro humano e densidade discreta, que funde a na
 
 Escreve, refina ou testa um prompt ou system prompt para outra LLM ou agente usar (não serve para geração de mídia).
 
+**[qualidade-noticias](qualidade-noticias/SKILL.md)**
+
+Testa, pontua e dá nota por notícia antes de publicar (ex.: 9,8/10) com a rubrica de 10 critérios e o avaliador incluído; não substitui a revisão humana.
+
+**[resumo-noticias](resumo-noticias/SKILL.md)**
+
+Escreve ou revisa o resumo de uma notícia curta e checada (manchete, card de capa, boletim do Reserva em Dia): 3 a 5 frases com fonte e data explícitas, tom calmo e nenhum número inventado.
+
 **[revisao-editorial-livro-ptbr](revisao-editorial-livro-ptbr/SKILL.md)**
 
 Revisa livro, ebook, capítulo ou prova diagramada em pt-BR como uma editora: triagem, estrutural, linha, voz, copidesque e prova, com folha de estilo, log de consultas e entrega em .docx com controle de alterações; termina na humanizacao-textual.
@@ -43,6 +55,10 @@ Engenharia de prosa para transições fluidas pelo modelo em degradê (A/AB -> B
 **[stylistic-fusion](stylistic-fusion/SKILL.md)**
 
 Aplica a voz narrativa do Hil, tirada das publicações dele, a textos técnicos: frases curtas e coloquiais, primeira pessoa, bastidor de projeto, reticências e fecho com pergunta simples.
+
+**[tecnicas-acoes-noticias](tecnicas-acoes-noticias/SKILL.md)**
+
+Escreve ou revisa o campo "O que fazer" / "Ações" de uma notícia de serviço: 2 a 5 passos verificáveis, com o canal oficial quando a fonte traz um.
 
 **[writer-groq-routing](writer-groq-routing/SKILL.md)**
 
