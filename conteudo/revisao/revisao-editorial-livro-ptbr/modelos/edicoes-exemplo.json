@@ -1,0 +1,34 @@
+{
+  "autor": "Revisão editorial",
+  "edicoes": [
+    {
+      "id": "L01",
+      "categoria": "referente",
+      "gravidade": "alta",
+      "original": "os dois dias se parecem",
+      "sugestao": "os dois casos se parecem",
+      "comentario": "O parágrafo falou de dois casos (cliente abastecido e produto esgotado), não de dois dias."
+    },
+    {
+      "id": "C01",
+      "categoria": "continuidade",
+      "gravidade": "alta",
+      "original": "O vizinho que lhe mandou a foto dos fardos",
+      "comentario": "Nenhum vizinho nem foto apareceu antes nesta cena. Preparar antes, trocar por quem já está na cena ou cortar?"
+    },
+    {
+      "id": "O01",
+      "categoria": "ortografia",
+      "original": "idéia",
+      "sugestao": "ideia",
+      "comentario": "Acordo de 2009: ditongo aberto em paroxítona perde o acento."
+    },
+    {
+      "id": "E01",
+      "categoria": "economia",
+      "original": "na manhã seguinte, o serviço pode amanhecer reduzido",
+      "sugestao": "no dia seguinte, o serviço pode amanhecer reduzido",
+      "comentario": "'Manhã seguinte' e 'amanhecer' dizem a mesma coisa."
+    }
+  ]
+}
