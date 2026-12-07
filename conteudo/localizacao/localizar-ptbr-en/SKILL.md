@@ -237,7 +237,7 @@ Para refazer uma localização a partir do original, siga a seção 1.5. Revisar
 ## 13. Integração com outras skills
 
 - **artigo-longo-narrativo:** preserve profundidade, estrutura de episódios, progressão e coesão. Esta skill localiza linguagem e cultura; não redefine acontecimentos.
-- **humanizar-posts-ptbr:** não aplique mecanicamente regras de humanização em português ao inglês; evite fragmentação e informalidade artificial.
+- **humanizacao-textual:** não aplique mecanicamente regras de humanização em português ao inglês; evite fragmentação e informalidade artificial.
 - **reforco-localizacao-en:** passo 2 obrigatório, sempre depois desta skill (seção 15).
 
 Prioridade em conflito:

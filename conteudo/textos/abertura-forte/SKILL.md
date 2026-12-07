@@ -5,7 +5,7 @@ description: >-
   parágrafos) de artigo longo, ensaio ou post narrativo em pt-BR (LinkedIn
   Artigos, Medium, blog), quando a abertura está morna, sem gancho ou não prende
   o leitor. Roda depois de artigo-longo-narrativo e antes de sliding-narrative e
-  humanizar-posts-ptbr. Não é para gancho de Reels/anúncio.
+  humanizacao-textual. Não é para gancho de Reels/anúncio.
 ---
 # Abertura forte (pt-BR, texto longo)
 
@@ -58,7 +58,7 @@ Escopo: só o trecho de abertura (1ª frase, 1º e 2º parágrafos e a passagem 
    - Fidelidade factual total? (1, eliminatório: se falhar, a nota é 0)
 6. A nota mínima para recomendar é 8,5. Se nenhuma chegar lá, reescreva a melhor até chegar.
 7. Quando o pedido já indica a linha a seguir (por exemplo, "na linha da opção 2"), entregue essa versão refinada como principal e no máximo uma variação.
-8. Depois, passe o texto por sliding-narrative (transições) e por humanizar-posts-ptbr (etapa final), sem desfazer a 1ª frase.
+8. Depois, passe o texto por sliding-narrative (transições) e por humanizacao-textual (etapa final), sem desfazer a 1ª frase.
 
 ## Entrega
 - A abertura recomendada (texto final do trecho), pronta para substituir a atual.

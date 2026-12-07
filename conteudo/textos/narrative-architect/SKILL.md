@@ -52,7 +52,7 @@ Para cada capítulo do livro, executar ciclicamente as seguintes etapas:
 ## 1. O Esqueleto (Narrative Architect)
 - **Criar Resumo Estruturado do Capítulo**, guiado diretamente pelos insumos do **item 3 do Nível Macro** (resumos progressivos e grafo de conexões).
 - Mapear os 6 a 8 blocos de apoio, destacando sementes a plantar e ganchos colhidos.
-- **Skills de Apoio Obrigatórias:** `Fusão Narrativa` (composição coesa), `Sliding Narrative` (fluxo em degradê), `Humanizer` (voz autoral e ritmo humano).
+- **Skills de Apoio Obrigatórias:** `Sliding Narrative` (fluxo em degradê e reescrita de fragmentos), `Humanizer` (voz autoral e ritmo humano).
 
 ## 2. Análise de Coesão do Capítulo (Upgrade Sliding Narrative)
 - **Modelo A/AB - B/BC - C/CD (Modelo em Degradê vs. Modelo em Blocos):**

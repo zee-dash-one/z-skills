@@ -13,7 +13,7 @@
 - [ ] Respostas das consultas aplicadas e trechos dependentes relidos.
 - [ ] Consultas abertas listadas com dono e próximo passo.
 - [ ] `check_tells.py` sem resíduo; marcas fortes resolvidas ou mantidas com motivo.
-- [ ] Todo texto reescrito ou sugerido passou pela humanizar-posts-ptbr.
+- [ ] Todo texto reescrito ou sugerido passou pela humanizacao-textual.
 - [ ] .docx abre com as alterações e comentários; versão limpa (se pedida) sem marca, comentário ou placeholder.
 - [ ] Prova: `check_copyedit.py --prova` e `compare_sources.py` rodados.
 

@@ -6,7 +6,7 @@ description: >-
   prova, nessa ordem, com folha de estilo, log de consultas ao autor e entrega
   em .docx com controle de alterações e comentários do Word. Norma brasileira
   (Acordo Ortográfico de 2009, VOLP, crase, regência, colocação, números).
-  Termina sempre na humanizar-posts-ptbr. Não serve para post curto nem para
+  Termina sempre na humanizacao-textual. Não serve para post curto nem para
   escrever texto novo.
 license: MIT (ver ATRIBUICOES.md)
 ---
@@ -30,7 +30,7 @@ Não se lapida frase que vai ser cortada. Leia tudo primeiro, decida o que o tex
 | 3 | Voz | Marcas de IA e voz do autor, sem achatar | lista de marcas e reescritas propostas | [voz.md](referencias/voz.md) |
 | 4 | Copidesque | Norma pt-BR, consistência, números, fatos a consultar | alterações controladas + folha de estilo + log de consultas | [copidesque-ptbr.md](referencias/copidesque-ptbr.md) |
 | 5 | Prova | Tipografia, hifenização, resíduos, fonte × prova | lista por página; nada substantivo muda | [prova.md](referencias/prova.md) |
-| 6 | Humanizar | Passada final da **humanizar-posts-ptbr** em todo texto que você reescreveu ou sugeriu | trechos finais + traços removidos | skill humanizar-posts-ptbr |
+| 6 | Humanizar | Passada final da **humanizacao-textual** em todo texto que você reescreveu ou sugeriu | trechos finais + traços removidos | skill humanizacao-textual |
 
 Skills de apoio na etapa 2: **abertura-forte** (diagnóstico e opções de abertura de capítulo), **artigo-longo-narrativo** (pontes entre frases e parágrafos, sem inventar fato) e **sliding-narrative** (transição entre seções e capítulo N → N+1). Elas sugerem; a decisão volta para o autor como antes/depois.
 
@@ -41,7 +41,7 @@ Em `scripts/`, Python 3 só com biblioteca padrão. Aceitam `.md` ou o `.txt` da
 | Script | Etapa | Mede |
 |---|---|---|
 | `prose_stats.py` | 0, 2 | Flesch adaptado ao pt-BR (Martins et al., 1996), tamanho e variação das frases, 1ª frase, ecos de radical, aberturas repetidas, advérbios em -mente, intensificadores, enchimento, fechos curtos |
-| `check_tells.py` | 3 | Catálogo da humanizar-posts-ptbr: resíduo (falha), forte, médio, fraco. Aspas curvas e travessão de diálogo não contam |
+| `check_tells.py` | 3 | Catálogo da humanizacao-textual: resíduo (falha), forte, médio, fraco. Aspas curvas e travessão de diálogo não contam |
 | `check_copyedit.py` | 4, 5 | AO 2009, crase, regência, concordância, pronomes, vícios, números e unidades, maiúsculas, pontuação, referentes (para ler); `--termos a/b` para consistência; `--prova` para tipografia |
 | `compare_sources.py` | 5 | Fonte aprovada × prova, frase a frase: o que sumiu, o que sobrou, o que mudou |
 | `build_review_docx.py` | entrega | .docx com alterações controladas e comentários a partir do log JSON |

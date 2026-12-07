@@ -2,10 +2,10 @@
 name: artigo-longo-narrativo
 description: >-
   Use ao escrever, revisar ou reescrever artigos longos para LinkedIn Artigos,
-  Medium e blogs, em português brasileiro ou inglês. Produz em duas fases
+  Medium e blogs, em português brasileiro ou inglês. Produz em fases
   separadas: primeiro o artigo pronto (com pontes narrativas entre frases e
-  parágrafos), depois a humanização com a humanizar-posts-ptbr sobre esse
-  resultado.
+  parágrafos), depois a abertura com a abertura-forte (padrão), depois a
+  humanização com a humanizacao-textual sobre esse resultado.
 ---
 # Artigo longo narrativo
 
@@ -70,9 +70,9 @@ Inclua referências só quando sustentarem uma afirmação do artigo ou oferecer
 
 A referência é de 1.300 a 1.700 palavras, como orientação e não como meta: a extensão acompanha a complexidade do assunto, as evidências e o formato. Não encha para bater a contagem nem corte contexto necessário para reduzir. Se pedirem uma versão curta para o feed, escreva um texto próprio para esse formato, em vez de cortar parágrafos do artigo.
 
-## 7. Processo de produção em duas fases
+## 7. Processo de produção em fases
 
-O artigo é produzido em duas fases separadas, nesta ordem e nunca ao mesmo tempo, como na localização para inglês (localizar-ptbr-en e depois reforco-localizacao-en).
+O artigo é produzido em fases separadas, nesta ordem e nunca ao mesmo tempo, como na localização para inglês (localizar-ptbr-en e depois reforco-localizacao-en): escreve o artigo (fase 1), aplica a abertura-forte à abertura (fase 2, padrão) e passa pela humanizacao-textual (fase 3).
 
 ### Fase 1: artigo pronto (esta skill)
 
@@ -84,15 +84,19 @@ O artigo é produzido em duas fases separadas, nesta ordem e nunca ao mesmo temp
 6. **Revisão editorial.** Verifique se o conflito central continua claro, se cada episódio acrescenta algo diferente, se há repetições, se algum assunto secundário tira o foco, se a introdução apenas apresenta o problema sem explicá-lo, se os títulos são simbólicos e não didáticos, se as transições são naturais, se o nível de detalhe é adequado e se o encerramento decorre da experiência. Leia a primeira e a última frase de cada seção como checagem complementar, sem substituir a leitura completa.
 7. **Controle de qualidade.** Avalie com a rubrica abaixo e corrija os problemas antes de finalizar. Quando a estrutura já funciona, prefira revisões pontuais e não reescreva tudo por pequenas questões de estilo.
 
-Com a fase 1 concluída, salve o artigo pronto como versão própria. Só então ele segue para a fase 2.
+Com a fase 1 concluída, salve o artigo pronto como versão própria. Só então ele segue para a fase 2 (abertura).
 
-### Fase 2: humanização (processo separado)
+### Fase 2: abertura com a abertura-forte (padrão)
 
-8. **Humanização (obrigatória antes de entregar).** Sobre o artigo pronto da fase 1, nunca sobre rascunho ou junto com a redação, carregue a skill humanizar-posts-ptbr e aplique os passos dela ao artigo inteiro: marcar os traços de IA, reescrever sem perder nem inventar fatos e fazer a leitura final em voz alta. Respeite a estrutura de artigo longo: a etapa não pode fragmentar parágrafos, desfazer as pontes narrativas, criar frases de efeito ou suspense, alterar fatos, trocar precisão por linguagem vaga nem transformar o artigo em post. Se as skills entrarem em conflito, vencem as regras de fidelidade factual e de narrativa longa. Salve o resultado como nova versão. Nenhum artigo é entregue sem passar por esta fase.
+8. **Abertura (padrão, antes da humanização).** Com o artigo pronto da fase 1, carregue a skill [abertura-forte](../abertura-forte/SKILL.md) e aplique os passos dela só ao trecho de abertura (1ª frase, 1º e 2º parágrafos e a passagem para a 1ª seção). O resto do artigo não muda. Se a abertura atual já vencer o diagnóstico dela, mantenha-a e registre isso. Salve o resultado como nova versão. Só pule esta fase se o autor pedir para não mexer na abertura. A abertura-forte continua existindo como skill própria, para quando só a abertura for o pedido; o método dela fica lá, não aqui.
+
+### Fase 3: humanização (processo separado)
+
+9. **Humanização (obrigatória antes de entregar).** Sobre o artigo da fase 2 (ou da fase 1, se a fase 2 foi pulada), nunca sobre rascunho ou junto com a redação, carregue a skill humanizacao-textual e aplique os passos dela ao artigo inteiro: marcar os traços de IA, reescrever sem perder nem inventar fatos e fazer a leitura final em voz alta. Respeite a estrutura de artigo longo: a etapa não pode fragmentar parágrafos, desfazer as pontes narrativas, criar frases de efeito ou suspense, alterar fatos, trocar precisão por linguagem vaga nem transformar o artigo em post. Se as skills entrarem em conflito, vencem as regras de fidelidade factual e de narrativa longa. Salve o resultado como nova versão. Nenhum artigo é entregue sem passar por esta fase.
 
 ### Versão em outro idioma
 
-9. **Adaptação de idioma.** Para inglês, parta do artigo aprovado em português e siga o fluxo de duas fases da localização: localizar-ptbr-en e depois reforco-localizacao-en. Preserve fatos, voz, profundidade e intenção, sem tradução literal.
+10. **Adaptação de idioma.** Para inglês, parta do artigo aprovado em português e siga o fluxo de duas fases da localização: localizar-ptbr-en e depois reforco-localizacao-en. Preserve fatos, voz, profundidade e intenção, sem tradução literal.
 
 ## 8. Rubrica de qualidade
 
@@ -115,11 +119,11 @@ Critérios de aprovação: nota final de pelo menos 8,5, nenhuma dimensão abaix
 ## 9. Formato da entrega
 
 Entregue:
-- o artigo completo, na versão humanizada da fase 2;
+- o artigo completo, na versão humanizada da fase 3;
 - a contagem de palavras;
 - as pendências de validação, só quando existirem;
 - um resumo das alterações, quando for revisão ou reescrita;
-- a confirmação de que passou pelas duas fases (artigo pronto e humanizar-posts-ptbr).
+- a confirmação de que passou pelas fases (artigo pronto, abertura-forte e humanizacao-textual) e se a abertura foi mantida.
 
 Não exponha o planejamento interno, a rubrica ou o processo de avaliação, salvo se pedirem. Não diga que o artigo está pronto para publicação se houver informação crítica pendente.
 

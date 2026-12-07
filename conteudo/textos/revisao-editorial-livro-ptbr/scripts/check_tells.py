@@ -2,9 +2,9 @@
 # SPDX-License-Identifier: MIT
 # Derived from check_tells.py in https://github.com/nuwrldnf8r/book_editor_skill
 # Copyright (c) 2026 Gavin. Localized for Brazilian Portuguese by zee-dash-one:
-# the pattern catalog now follows our humanizar-posts-ptbr skill.
+# the pattern catalog now follows our humanizacao-textual skill.
 # See ../ATRIBUICOES.md for the full MIT notice.
-"""Varredura de marcas de escrita de IA em pt-BR (catálogo da humanizar-posts-ptbr).
+"""Varredura de marcas de escrita de IA em pt-BR (catálogo da humanizacao-textual).
 
 Níveis, do mais forte para o mais fraco, na ordem do catálogo:
 
@@ -214,7 +214,7 @@ def main():
     if total["RESÍDUO"] or (args.falhar_forte and total["FORTE"]):
         print("RESULTADO: NÃO ENTREGAR. Corrija e rode de novo.")
         sys.exit(1)
-    print("RESULTADO: sem resíduo. Revise as marcas com critério e siga para a humanizar-posts-ptbr.")
+    print("RESULTADO: sem resíduo. Revise as marcas com critério e siga para a humanizacao-textual.")
 
 
 if __name__ == "__main__":

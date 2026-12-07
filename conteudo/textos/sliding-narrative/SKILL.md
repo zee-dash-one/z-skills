@@ -4,6 +4,8 @@ description: >-
   Metodologia de engenharia de prosa para transições fluidas e narrativas densas,
   adotando o modelo em degradê (A/AB -> B/BC -> C/CD) para evitar deadlocks de atenção
   e garantir vazamento planejado entre temas e capítulos.
+  Inclui o modo reescrita, para juntar num texto fluido um material que já existe
+  em fragmentos.
 ---
 # Sliding Narrative (PT-BR)
 
@@ -53,6 +55,25 @@ Cada parágrafo funciona como um *commit* atômico que prepara o ambiente de com
 A mesma lógica em degradê deve ser aplicada entre os grandes blocos de pensamento da obra:
 - **Fechamento do Capítulo N:** O parágrafo final do Capítulo N conclui a sua tese interna, mas deixa aberta a pergunta operacional ou o desdobramento crítico que o Capítulo N+1 é obrigado a responder.
 - **Abertura do Capítulo N+1:** Não começa do zero nem faz recapitulações mornas. Ele engata diretamente no resíduo deixado pelo Capítulo N e acelera o novo tema.
+
+---
+
+## Modo reescrita (texto que já existe em fragmentos)
+
+Use quando o material chega pronto, mas em pedaços: tópicos, resumos, rascunhos separados ou trechos pouco desenvolvidos. O objetivo continua sendo o degradê; aqui ele é aplicado a um texto que não foi escrito em sequência.
+
+1. **Compreender a intenção:** identifique a mensagem central, as ideias essenciais, a lógica do argumento e o resultado que o autor quer alcançar.
+2. **Reorganizar quando a estrutura atrapalha:** reordene frases, parágrafos e ideias quando a ordem original prejudica a narrativa. Se a ordem já funciona, mantenha.
+3. **Ligar pelo degradê:** em vez de só emendar A e C, construa A → AB → B → BC → C, de modo que o fim de cada parte prepare a seguinte.
+4. **Preservar a voz:** mantenha a intenção, o posicionamento e o tom do autor, respeitando o gênero do texto.
+
+Restrições:
+- Não altere a mensagem nem a conclusão pretendida pelo autor, e não elimine ideias essenciais.
+- Não invente fatos, argumentos ou evidências.
+- Não force conexões entre ideias sem relação lógica, nem use transições artificiais ou repetitivas.
+- Não alongue o texto: cada frase precisa contribuir para o pensamento.
+
+Depois, rode os protocolos de verificação da seção 4.
 
 ---
 

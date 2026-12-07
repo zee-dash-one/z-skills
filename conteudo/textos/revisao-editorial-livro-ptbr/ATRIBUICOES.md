@@ -6,14 +6,14 @@ As licenças foram conferidas em 07/12/2026 no arquivo LICENSE de cada repositó
 
 | Fonte | Commit conferido | O que entrou aqui | Como |
 |---|---|---|---|
-| [nuwrldnf8r/book_editor_skill](https://github.com/nuwrldnf8r/book_editor_skill) (`book-editor/`) | `55abf13` | Pipeline em etapas (triagem, estrutural, linha, voz, copidesque, prova), leitura fria, diagnósticos de abertura e fecho, lentes de voz, tabela trocar × propor; `prose_stats.py` e `check_tells.py` | Ideias reescritas em pt-BR; scripts derivados e reescritos para o português (sílabas, Flesch de Martins et al., catálogo da humanizar-posts-ptbr) |
+| [nuwrldnf8r/book_editor_skill](https://github.com/nuwrldnf8r/book_editor_skill) (`book-editor/`) | `55abf13` | Pipeline em etapas (triagem, estrutural, linha, voz, copidesque, prova), leitura fria, diagnósticos de abertura e fecho, lentes de voz, tabela trocar × propor; `prose_stats.py` e `check_tells.py` | Ideias reescritas em pt-BR; scripts derivados e reescritos para o português (sílabas, Flesch de Martins et al., catálogo da humanizacao-textual) |
 | [lfurze/claude-skills](https://github.com/lfurze/claude-skills) (`book-editor/`) | `1f2c647` | Saída .docx com alterações controladas e comentários; o que vira alteração × comentário em cada etapa; calibração e trabalho por blocos; guia de estilo | Referência técnica reescrita; `build_review_docx.py` segue essa abordagem com código novo |
 | [magnus919/agent-skills](https://github.com/magnus919/agent-skills) (`copy-editor/`) | `b96d682` | Briefing, folha de estilo, log de consultas, checklist de entrega; trocar, consultar, deixar ou escalar; delegação a subagentes | Modelos adaptados ao português e à norma brasileira |
 | [danjdewhurst/story-skills](https://github.com/danjdewhurst/story-skills) (`skills/line-editing/`) | `5176568` | Formato de nota antes/depois com motivo em uma linha, lotes de ~20 edições, checklist de linha e de prova | Formato e checklist reescritos com exemplos em pt-BR |
 
 **Fontes excluídas:** nenhuma. Os quatro repositórios têm licença MIT.
 
-**O que é original deste repositório:** todo o conteúdo de norma brasileira (Acordo de 2009, crase, regência, concordância, colocação pronominal, vícios, números e unidades, travessão e aspas), as obras de referência brasileiras, `check_copyedit.py`, `compare_sources.py`, `textutil.py`, os testes e o caso Reserva em Dia. O catálogo de marcas de IA vem da nossa skill `humanizar-posts-ptbr`, que credita as próprias fontes.
+**O que é original deste repositório:** todo o conteúdo de norma brasileira (Acordo de 2009, crase, regência, concordância, colocação pronominal, vícios, números e unidades, travessão e aspas), as obras de referência brasileiras, `check_copyedit.py`, `compare_sources.py`, `textutil.py`, os testes e o caso Reserva em Dia. O catálogo de marcas de IA vem da nossa skill `humanizacao-textual`, que credita as próprias fontes.
 
 ---
 

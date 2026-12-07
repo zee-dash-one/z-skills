@@ -42,7 +42,7 @@ Conteúdo institucional fala do porquê. Quem lê deve sentir o valor que guiou 
 6. **Corte o que soa como release note:** listas de "antes/agora", números de limite, nomes de botões e telas, datas de decisão, migração, papéis técnicos, qualquer coisa técnica (agentes, banco, código).
 7. **Voz institucional:** primeira pessoa do plural ("acreditamos", "melhoramos", "fizemos uma escolha"), nunca o nome do fundador. O repost pessoal do fundador fica na voz dele (eu/minha), pode trazer bastidor técnico e sempre cita o post original.
 8. **Trava factual:** os valores e o que se diz da experiência precisam corresponder ao que o brief diz que existe.
-9. **Humanize** (humanizar-posts-ptbr) sem apagar o tom acolhedor ou de manifesto, e cheque se um leitor de fora acharia que é um changelog. Se achar, reescreva. Texto escrito pelo próprio Hil entra como está.
+9. **Humanize** (humanizacao-textual) sem apagar o tom acolhedor ou de manifesto, e cheque se um leitor de fora acharia que é um changelog. Se achar, reescreva. Texto escrito pelo próprio Hil entra como está.
 
 ## Exemplo aprovado: carrossel de 4 cards
 1. Comunidades que acolhem. Pessoas que cuidam. / Um novo cuidado com os espaços de comunhão.

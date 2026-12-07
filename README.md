@@ -6,49 +6,185 @@ Esta cópia versionada é a referência. Cada skill usada pelos bots aponta para
 
 **Como chegam aos bots.** Para os cérebros do CUBU (o Six, depois o da esposa), `z-server-01/scripts/cubu-chat-bot/cubu-brain-extras.py <container> [--box]` copia as skills, instala os fluxos (`fluxos/`) e **desliga as skills padrão do Hermes que mandam rodar comandos** (lista `NEEDS_TERMINAL`: o cérebro do CUBU não tem terminal; ex.: `google-workspace`). Esse script recusa as MALICEs; as skills do navegador das MALICEs vêm de `z-server-01/scripts/hermes/box-tools/skills/`. **Regras para escrever skills e fluxos:** curtas e só com o que o bot precisa; nomes e textos **sem o prefixo `cubu-`** (o filtro de saída do Thalamus os troca por "[detalhe interno omitido]"); assunto de ferramenta ou site fica só como skill, nunca no `SOUL.md`; nunca coloque senha, chave ou dado pessoal; a descrição (`description`) é o que faz o bot chamar a skill.
 
-## Estrutura
+## Índice de skills
 
-| Categoria | Skill | Para que serve |
-|---|---|---|
-| `conteudo/textos` | [abertura-forte](conteudo/textos/abertura-forte/SKILL.md) | Use ao escrever ou reescrever a abertura (título já dado, 1ª frase, 1º e 2º parágrafos) de artigo longo, ensaio ou post narrativo em pt-B... |
-| `conteudo/textos` | [artigo-longo-narrativo](conteudo/textos/artigo-longo-narrativo/SKILL.md) | Use ao escrever, revisar ou reescrever artigos longos para LinkedIn Artigos, Medium e blogs, em português brasileiro ou inglês. Produz em... |
-| `conteudo/textos` | [humanizar-posts-ptbr](conteudo/textos/humanizar-posts-ptbr/SKILL.md) | Etapa final obrigatória antes de entregar qualquer texto de post de LinkedIn ou Instagram (inclusive legendas): marcar traços de escrita ... |
-| `conteudo/textos` | [narrative-architect](conteudo/textos/narrative-architect/SKILL.md) | Metodologia de engenharia narrativa para orquestração de obras completas (Nível Macro com grafo de nós e arcos de 6-8 partes) e ciclo de produção de capítulos (Nível Micro). |
-| `conteudo/textos` | [sliding-narrative](conteudo/textos/sliding-narrative/SKILL.md) | Engenharia de prosa contínua com modelo em degradê (A/AB -> B/BC -> C/CD), eliminação de ilhas de pensamento, transições intercapítulos e cura de page-turner. |
-| `conteudo/textos` | [narrative-fusion](conteudo/textos/narrative-fusion/SKILL.md) | Transforma textos fragmentados em composições fluidas e coesas, reconstruindo a progressão lógica e as transições naturais entre ideias. |
-| `conteudo/textos` | [pait](conteudo/textos/pait/SKILL.md) | Arquitetura de Prosa e Transformação Integrada (APTI): funde narrativa doméstica com análise técnica densa (Vetor de Concreção vs. Vetor de Lastro). |
-| `conteudo/textos` | [stylistic-fusion](conteudo/textos/stylistic-fusion/SKILL.md) | Fusão de vozes (60% Wilde / 40% Peterson) para prosa técnica com ironia bucólica e gravidade moral. |
-| `conteudo/textos` | [dialectical-vector](conteudo/textos/dialectical-vector/SKILL.md) | Função 40/60 de reescrita técnica: refração comportamental (nostalgia) vs. gravidade sistêmica (competência). |
-| `conteudo/textos` | [prompt-builder](conteudo/textos/prompt-builder/SKILL.md) | Use when writing, refining or testing a prompt or system prompt for another LLM or agent to use (not media generation). |
-| `conteudo/textos` | [writer-groq-routing](conteudo/textos/writer-groq-routing/SKILL.md) | Use when writing copy, drafts, titles, threads, or transcripts via Groq, OpenRouter free, or SambaNova (Writer operator or any bot follow... |
-| `conteudo/textos` | [revisao-editorial-livro-ptbr](conteudo/textos/revisao-editorial-livro-ptbr/SKILL.md) | Use para revisar livro, ebook, capítulo ou prova diagramada em pt-BR como uma editora faz: triagem, estrutural, linha, voz, copidesque e prova, com saída .docx com contr... |
-| `conteudo/localizacao` | [localizar-ptbr-en](conteudo/localizacao/localizar-ptbr-en/SKILL.md) | Localiza textos de português brasileiro para inglês americano natural, com compreensão obrigatória do contexto global, local e técnico-na... |
-| `conteudo/localizacao` | [reforco-localizacao-en](conteudo/localizacao/reforco-localizacao-en/SKILL.md) | Second, mandatory step of every pt-BR to English localization: independent native-English editorial review of a COMPLETED English article... |
-| `engenharia` | [estrutura-projeto-agentes](engenharia/estrutura-projeto-agentes/SKILL.md) | Use sempre que for criar, organizar ou orientar tarefas num projeto local para o Cursor ou outro agente de código: garante AGENTS.md na r... |
-| `engenharia` | [instrucoes-para-cursor-local](engenharia/instrucoes-para-cursor-local/SKILL.md) | Use sempre que for mostrar, escrever ou executar código, scripts ou comandos de shell para o usuário: em vez de rodar, escreva instruções... |
-| `engenharia` | [plan-and-breakdown](engenharia/plan-and-breakdown/SKILL.md) | Use when a feature, fix or technical goal must become a short spec plus ordered, testable tasks (usually .todo/ files for a local Cursor ... |
-| `engenharia` | [pr-flow](engenharia/pr-flow/SKILL.md) | Use when the user asks to open, audit, review, merge or release a pull request; includes a short security checklist. |
-| `engenharia` | [smoke-test-entrega](engenharia/smoke-test-entrega/SKILL.md) | Use quando o Hil pedir pra verificar uma entrega, disser que uma atualização de um projeto subiu, ou pedir ao PO pra montar ou atualizar ... |
-| `midia/audio` | [audio-elevenlabs-tts](midia/audio/audio-elevenlabs-tts/SKILL.md) | Use when generating short narrations (≤3 min) with ElevenLabs TTS via the Áudio operator, including multi-account round-robin across hild... |
-| `midia/audio` | [suno-music-jingle](midia/audio/suno-music-jingle/SKILL.md) | Use when a short song or jingle (e.g. for an Instagram post) must be created with the user's signed-in Suno account in the box browser, o... |
-| `midia/imagem` | [image-style-presets](midia/imagem/image-style-presets/SKILL.md) | Use when choosing or applying image styles: advertising, anime/manga, realistic, comics/HQ, or kids illustration before generating. |
-| `midia/imagem` | [image-visual-routing](midia/imagem/image-visual-routing/SKILL.md) | Use when creating images or game sprites. Only the Image operator generates. Routes SpriteCook, Pika, Leonardo, TensorArt, Krea, or Gener... |
-| `midia/imagem` | [leonardo-ai](midia/imagem/leonardo-ai/SKILL.md) | Use ao gerar imagens no Leonardo.ai (app.leonardo.ai) pelo navegador da box com a conta ja logada. Nao serve para sprites de jogo. |
-| `midia/imagem` | [leonardo-ai-prompts](midia/imagem/leonardo-ai-prompts/SKILL.md) | Use ao escrever o prompt para o Leonardo.ai: estrutura curta, texto na imagem, negativos, modelo e proporcao. |
-| `midia/imagem` | [leonardo-ai-edicao-e-tokens](midia/imagem/leonardo-ai-edicao-e-tokens/SKILL.md) | Use no Leonardo.ai para tokens (saldo, custo, plano gratis) e para pos-edicao: upscale, remover fundo, Canvas, imagem de referencia. |
-| `midia/imagem` | [tensorart](midia/imagem/tensorart/SKILL.md) | Use when generating images on TensorArt (tensor.art) via the signed-in box browser. Optional API path if an Access Key is configured late... |
-| `midia/video` | [google-ai-studio-veo](midia/video/google-ai-studio-veo/SKILL.md) | Use when generating a short AI video with Veo — prefer Google Flow Veo 3.1 Fast as fallback; AI Studio Veo 3.1 when unlocked. Prefer Imag... |
-| `midia/video` | [pixverse-video](midia/video/pixverse-video/SKILL.md) | Use when generating or iterating AI video on PixVerse via the box browser. Prefer image-to-video from an Image-agent still or an uploaded... |
-| `midia/video` | [video-shorts-routing](midia/video/video-shorts-routing/SKILL.md) | Use when generating YouTube/IG Shorts (9:16) video clips. Only the Video operator generates. Defaults PixVerse image-to-video; Veo 3.1 on... |
-| `operacao` | [opencode-cron-tarefas](operacao/opencode-cron-tarefas/SKILL.md) | Use quando o Hil pedir para criar, agendar, listar, buscar, alterar ou remover tarefas repetitivas (cron) para o agente OpenCode rodar co... |
-| `operacao` | [opencode-notificacoes](operacao/opencode-notificacoes/SKILL.md) | Use quando for preciso avisar o Hil de algo muito importante ou registrar que uma tarefa de cron foi executada. Ensina o sistema central ... |
-| `operacao` | [google-agenda-e-email](operacao/google-agenda-e-email/SKILL.md) | Use para ver ou criar compromissos na agenda do usuario e para buscar e ler e-mails dele (Google), pela API oficial, sem abrir o navegador. |
-| `operacao` | [meus-arquivos](operacao/meus-arquivos/SKILL.md) | Use para guardar, ler, editar ou mostrar arquivos do usuario (relatorios, textos, imagens baixadas, prints) e para enviar imagem ou arquivo no chat. |
-| `operacao` | [criar-fluxo](operacao/criar-fluxo/SKILL.md) | Use quando o usuario pedir para criar, mudar, listar ou apagar um fluxo de trabalho (receita passo a passo), ou quando uma tarefa se repetir e valer virar fluxo. |
-| `operacao` | [senhas-no-cofre](operacao/senhas-no-cofre/SKILL.md) | Use para entrar em sites com e-mail, usuario, senha ou codigo 2FA do usuario sem ver nem pedir esses valores: caixa de texto no chat, cofre e digitacao direta no campo. |
-| `operacao` | [ponte-humana](operacao/ponte-humana/SKILL.md) | Use sempre que o Hil pedir algo que outro bot do ecossistema vai executar, incluindo regras ou tarefas novas nos projetos: como a Malfoyd... |
-| `projetos/devotio` | [devotio-decisao-reformada](projetos/devotio/devotio-decisao-reformada/SKILL.md) | Use sempre que for decidir ou propor uma funcionalidade, uma permissão ou um papel no Devotio (quem pode o quê, quem lidera, se algo muda... |
-| `projetos/devotio` | [devotio-valores-nao-changelog](projetos/devotio/devotio-valores-nao-changelog/SKILL.md) | Use ao escrever conteúdo institucional de um produto (ex.: Instagram e página LinkedIn do Devotio) sobre uma mudança ou funcionalidade no... |
+Cada skill aparece com link e, logo abaixo, um resumo de uma linha: o que ela faz e quando usar.
+
+### `conteudo/textos`
+
+**[abertura-forte](conteudo/textos/abertura-forte/SKILL.md)**
+
+Escreve ou reescreve a abertura (1ª frase, 1º e 2º parágrafos) de artigo longo, ensaio ou post narrativo em pt-BR quando ela está morna ou não prende o leitor; roda depois de artigo-longo-narrativo e antes de sliding-narrative e humanizacao-textual.
+
+**[artigo-longo-narrativo](conteudo/textos/artigo-longo-narrativo/SKILL.md)**
+
+Escreve, revisa ou reescreve artigos longos para LinkedIn Artigos, Medium e blogs, em pt-BR ou inglês, em fases: artigo pronto, abertura com a abertura-forte (padrão) e humanização com a humanizacao-textual.
+
+**[dialectical-vector](conteudo/textos/dialectical-vector/SKILL.md)**
+
+Framework genérico de engenharia de prosa para controlar a densidade estilística, a complexidade técnica e a transição narrativa por vetores de força.
+
+**[humanizacao-textual](conteudo/textos/humanizacao-textual/SKILL.md)**
+
+Etapa final obrigatória antes de entregar post de LinkedIn ou Instagram (inclusive legendas): marca traços de escrita de IA, reescreve sem perder nem inventar fatos e faz leitura final em voz alta.
+
+**[narrative-architect](conteudo/textos/narrative-architect/SKILL.md)**
+
+Engenharia narrativa para orquestrar obras completas e o ciclo de produção de capítulos, com grafo de ligações fortes e fracas, arcos de tensão em 6 a 8 partes e transições em degradê.
+
+**[pait](conteudo/textos/pait/SKILL.md)**
+
+Engenharia de prosa focada em lastro humano e densidade discreta, que funde a narrativa pessoal com a análise técnica sem perder a simplicidade do lar.
+
+**[prompt-builder](conteudo/textos/prompt-builder/SKILL.md)**
+
+Escreve, refina ou testa um prompt ou system prompt para outra LLM ou agente usar (não serve para geração de mídia).
+
+**[revisao-editorial-livro-ptbr](conteudo/textos/revisao-editorial-livro-ptbr/SKILL.md)**
+
+Revisa livro, ebook, capítulo ou prova diagramada em pt-BR como uma editora: triagem, estrutural, linha, voz, copidesque e prova, com folha de estilo, log de consultas e entrega em .docx com controle de alterações; termina na humanizacao-textual.
+
+**[sliding-narrative](conteudo/textos/sliding-narrative/SKILL.md)**
+
+Engenharia de prosa para transições fluidas pelo modelo em degradê (A/AB -> B/BC -> C/CD), entre temas e capítulos, com modo reescrita para juntar num texto fluido um material que já existe em fragmentos.
+
+**[stylistic-fusion](conteudo/textos/stylistic-fusion/SKILL.md)**
+
+Aplica a voz narrativa do Hil, tirada das publicações dele, a textos técnicos: frases curtas e coloquiais, primeira pessoa, bastidor de projeto, reticências e fecho com pergunta simples.
+
+**[writer-groq-routing](conteudo/textos/writer-groq-routing/SKILL.md)**
+
+Escreve copy, rascunhos, títulos, threads ou transcrições via Groq, OpenRouter free ou SambaNova (operador Writer ou qualquer bot com o mesmo roteamento).
+
+### `conteudo/localizacao`
+
+**[localizar-ptbr-en](conteudo/localizacao/localizar-ptbr-en/SKILL.md)**
+
+Localiza textos de pt-BR para inglês americano natural preservando fatos, voz e intenção; passo 1 da localização, e o resultado segue sempre para o reforco-localizacao-en.
+
+**[reforco-localizacao-en](conteudo/localizacao/reforco-localizacao-en/SKILL.md)**
+
+Passo 2 obrigatório de toda localização de pt-BR para inglês: revisão editorial independente, em inglês nativo, de um artigo em inglês já concluído pelo localizar-ptbr-en.
+
+### `engenharia`
+
+**[estrutura-projeto-agentes](engenharia/estrutura-projeto-agentes/SKILL.md)**
+
+Cria, organiza ou orienta tarefas num projeto local para o Cursor ou outro agente de código, garantindo AGENTS.md na raiz, .todo/README.md e .docs/ referenciando uns aos outros.
+
+**[instrucoes-para-cursor-local](engenharia/instrucoes-para-cursor-local/SKILL.md)**
+
+Quando for mostrar, escrever ou executar código, scripts ou comandos para o usuário: em vez de rodar, escreve instruções .md em .todo/ para o Cursor local dele executar.
+
+**[plan-and-breakdown](engenharia/plan-and-breakdown/SKILL.md)**
+
+Transforma uma funcionalidade, correção ou objetivo técnico numa spec curta mais tarefas ordenadas e testáveis (em geral arquivos .todo/ para o Cursor local executar).
+
+**[pr-flow](engenharia/pr-flow/SKILL.md)**
+
+Abre, audita, revisa, faz merge ou release de um pull request quando o usuário pede; inclui um checklist curto de segurança.
+
+**[smoke-test-entrega](engenharia/smoke-test-entrega/SKILL.md)**
+
+Verifica uma entrega quando o Hil pede ou diz que uma atualização subiu: o PO abre o site publicado e roda o roteiro de smoke test do projeto.
+
+### `midia/audio`
+
+**[audio-elevenlabs-tts](midia/audio/audio-elevenlabs-tts/SKILL.md)**
+
+Gera narrações curtas (até 3 min) com ElevenLabs TTS pelo operador Áudio, inclusive rodízio entre as contas hilderney e zapfcoorp.
+
+**[suno-music-jingle](midia/audio/suno-music-jingle/SKILL.md)**
+
+Cria música ou jingle curto (por exemplo, para post de Instagram) com a conta Suno logada no navegador da box, ou baixa a faixa gerada como MP3.
+
+### `midia/imagem`
+
+**[image-style-presets](midia/imagem/image-style-presets/SKILL.md)**
+
+Escolhe ou aplica estilos de imagem antes de gerar: publicidade, anime/mangá, realista, quadrinhos/HQ ou ilustração infantil.
+
+**[image-visual-routing](midia/imagem/image-visual-routing/SKILL.md)**
+
+Roteia pedidos de imagem ou sprite de jogo para SpriteCook, Pika, Leonardo, TensorArt, Krea ou GenerateImage; só o operador Imagem gera.
+
+**[leonardo-ai](midia/imagem/leonardo-ai/SKILL.md)**
+
+Gera imagens no Leonardo.ai pelo navegador da box com a conta já logada; não serve para sprites de jogo.
+
+**[leonardo-ai-edicao-e-tokens](midia/imagem/leonardo-ai-edicao-e-tokens/SKILL.md)**
+
+No Leonardo.ai, cuida de tokens (saldo, custo, plano grátis) e de pós-edição: upscale, remover fundo, Canvas e imagem de referência.
+
+**[leonardo-ai-prompts](midia/imagem/leonardo-ai-prompts/SKILL.md)**
+
+Escreve o prompt para o Leonardo.ai: estrutura curta, texto na imagem, negativos, modelo e proporção.
+
+**[tensorart](midia/imagem/tensorart/SKILL.md)**
+
+Gera imagens no TensorArt pelo navegador da box logado, com caminho opcional por API se houver Access Key; não serve para sprites de jogo.
+
+### `midia/video`
+
+**[google-ai-studio-veo](midia/video/google-ai-studio-veo/SKILL.md)**
+
+Gera vídeo curto com IA usando o Veo (Google Flow Veo 3.1 Fast como alternativa; AI Studio Veo 3.1 quando liberado), preferindo imagem do agente de Imagem quando a fidelidade importa.
+
+**[pixverse-video](midia/video/pixverse-video/SKILL.md)**
+
+Gera ou itera vídeo com IA no PixVerse pelo navegador da box, preferindo imagem-para-vídeo a partir de uma imagem do agente de Imagem ou enviada.
+
+**[video-shorts-routing](midia/video/video-shorts-routing/SKILL.md)**
+
+Gera clipes verticais (9:16) para YouTube/IG Shorts; só o operador Vídeo gera, com PixVerse imagem-para-vídeo como padrão e Veo 3.1 como alternativa.
+
+### `operacao`
+
+**[criar-fluxo](operacao/criar-fluxo/SKILL.md)**
+
+Cria, muda, lista ou apaga um fluxo de trabalho (receita passo a passo) quando o usuário pede, ou quando uma tarefa se repete e vale virar fluxo.
+
+**[google-agenda-e-email](operacao/google-agenda-e-email/SKILL.md)**
+
+Vê ou cria compromissos na agenda do usuário e busca e lê os e-mails dele (Google), pela API oficial, sem abrir o navegador.
+
+**[meus-arquivos](operacao/meus-arquivos/SKILL.md)**
+
+Guarda, lê, edita ou mostra arquivos do usuário (relatórios, textos, imagens, prints) e envia imagem ou arquivo no chat.
+
+**[opencode-cron-tarefas](operacao/opencode-cron-tarefas/SKILL.md)**
+
+Cria, agenda, lista, busca, altera ou remove tarefas repetitivas (cron) do agente OpenCode como usuário melchior, incluindo o registro em JSON e a entrada no crontab.
+
+**[opencode-notificacoes](operacao/opencode-notificacoes/SKILL.md)**
+
+Avisa o Hil de algo muito importante ou registra que uma tarefa de cron rodou, pelo sistema central de notificações do OpenCode (SQLite, sininho do portal e push via ntfy).
+
+**[perfil-da-pessoa](operacao/perfil-da-pessoa/SKILL.md)**
+
+Lê ou mantém a bio da pessoa (o texto sobre quem ela é, no perfil dela no app) conforme aprende coisas duráveis sobre ela.
+
+**[pesquisa-na-web](operacao/pesquisa-na-web/SKILL.md)**
+
+Pesquisa na internet e lê páginas públicas (notícias, documentação, preços, clima, fatos que mudam), sem abrir o navegador.
+
+**[ponte-humana](operacao/ponte-humana/SKILL.md)**
+
+Quando o Hil pede algo que outro bot vai executar: como a Malfoyd esclarece o pedido, roteia para o bot certo, junta os resultados e devolve ao Hil.
+
+**[senhas-no-cofre](operacao/senhas-no-cofre/SKILL.md)**
+
+Entra em sites com e-mail, usuário, senha ou código 2FA do usuário sem ver nem pedir esses valores, pela caixa de texto no chat, o cofre e a digitação direta no campo.
+
+### `projetos/devotio`
+
+**[devotio-decisao-reformada](projetos/devotio/devotio-decisao-reformada/SKILL.md)**
+
+Decide ou propõe funcionalidade, permissão ou papel no Devotio (quem pode o quê, quem lidera), partindo das comunidades reais da igreja e dos valores reformados tradicionais.
+
+**[devotio-valores-nao-changelog](projetos/devotio/devotio-valores-nao-changelog/SKILL.md)**
+
+Escreve conteúdo institucional de um produto (ex.: Instagram e LinkedIn do Devotio) sobre mudança ou funcionalidade nova, falando dos valores e motivos, nunca como log de mudanças.
 
 ## Regras
 

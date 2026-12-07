@@ -215,7 +215,7 @@ Do not claim that the article has been published, uploaded, scheduled, or approv
 - **localizar-ptbr-en** owns translation and localization from pt-BR to en-US, including every comparison with the Portuguese original, and must finish before this skill starts.
 - **reforco-localizacao-en** owns second-pass analysis and native-English editing of that completed English artifact, in English only, without revisiting the pt-BR original.
 - **artigo-longo-narrativo** may define the original article's narrative architecture, but this skill must not silently redesign it.
-- **humanizar-posts-ptbr** must not be applied as a Portuguese stylistic rule set to English prose.
+- **humanizacao-textual** must not be applied as a Portuguese stylistic rule set to English prose.
 
 **Priority when rules conflict:**
 

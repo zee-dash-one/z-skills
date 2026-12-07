@@ -73,7 +73,7 @@ Consulta: nenhum vizinho nem foto apareceu antes nesta cena, e no cap. 2 quem ma
 
 ## Antes de oferecer qualquer reescrita
 
-Passe a sua própria sugestão pelo mesmo filtro que você cobra do autor: `check_tells.py` sobre o trecho e o catálogo da humanizar-posts-ptbr (contraste "não é X, é Y", tríade, travessão como conector, exagero). É fácil "consertar" uma frase entregando outra com marca nova.
+Passe a sua própria sugestão pelo mesmo filtro que você cobra do autor: `check_tells.py` sobre o trecho e o catálogo da humanizacao-textual (contraste "não é X, é Y", tríade, travessão como conector, exagero). É fácil "consertar" uma frase entregando outra com marca nova.
 
 ## Skills de apoio
 

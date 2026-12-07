@@ -6,7 +6,7 @@ Fluxo para planejar, escrever e revisar capítulos em português brasileiro, ini
 
 - [Abertura forte](../conteudo/textos/abertura-forte/SKILL.md): desenvolver uma entrada que atraia o leitor e prepare o tema. Adaptar o método de artigos a capítulos, sem exigir múltiplas opções quando não forem necessárias.
 - [Sliding Narrative](../conteudo/textos/sliding-narrative/SKILL.md): conectar ideias, parágrafos e capítulos por transições naturais em degradê (A → AB → B → BC).
-- [Humanizar posts PT-BR](../conteudo/textos/humanizar-posts-ptbr/SKILL.md): usar os princípios de humanização como **última etapa editorial**, depois que o conteúdo, a estrutura, as transições e a verificação factual estiverem prontos. Adaptar para livro, sem impor formato de post ou de rede social.
+- [Humanização textual PT-BR](../conteudo/textos/humanizacao-textual/SKILL.md): usar os princípios de humanização como **última etapa editorial**, depois que o conteúdo, a estrutura, as transições e a verificação factual estiverem prontos. Adaptar para livro, sem impor formato de post ou de rede social.
 
 ## 1. Entender e planejar
 
@@ -38,7 +38,7 @@ Aplicar [Sliding Narrative](../conteudo/textos/sliding-narrative/SKILL.md) para 
 
 ## 5. Humanizar — última etapa editorial
 
-Com o restante do texto pronto, aplicar os princípios de [Humanizar posts PT-BR](../conteudo/textos/humanizar-posts-ptbr/SKILL.md) ao capítulo: retirar clichês, exageros e construções mecânicas; revisar o ritmo e preservar a voz do autor. Não adotar automaticamente ganchos, CTAs, tamanho de parágrafo ou formatação de redes sociais.
+Com o restante do texto pronto, aplicar os princípios de [Humanização textual PT-BR](../conteudo/textos/humanizacao-textual/SKILL.md) ao capítulo: retirar clichês, exageros e construções mecânicas; revisar o ritmo e preservar a voz do autor. Não adotar automaticamente ganchos, CTAs, tamanho de parágrafo ou formatação de redes sociais.
 
 Preservar fatos, datas, números, fontes e ressalvas; não inventar informações ou experiências para parecer natural. Se a revisão mudar alguma afirmação, conferir novamente sua fidelidade antes da entrega.
 

@@ -1,11 +1,11 @@
 ---
-name: Humanizar posts PT-BR
+name: humanizacao-textual
 description: >-
   Etapa final obrigatória antes de entregar qualquer texto de post de LinkedIn ou
   Instagram (inclusive legendas): marcar traços de escrita de IA, reescrever sem
   perder nem inventar fatos e fazer leitura final em voz alta.
 ---
-# Humanizar posts (PT-BR)
+# Humanização textual (PT-BR)
 
 Fontes (resumidas com palavras próprias):
 - Humanizer, Fabio Akita: https://github.com/akitaonrails/my-skills/blob/master/humanizer/SKILL.md (baseado em Wikipedia "Signs of AI writing": https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)
@@ -50,4 +50,4 @@ Leia em voz alta. Pergunte: o que ainda soa máquina? Algo foi somado ou perdido
 
 ---
 
-Cópia versionada desta skill: [z-skills/conteudo/textos/humanizar-posts-ptbr/SKILL.md](https://github.com/zee-dash-one/z-skills/blob/main/conteudo/textos/humanizar-posts-ptbr/SKILL.md). Ao mudar esta skill, atualize também o arquivo no repo.
+Cópia versionada desta skill: [z-skills/conteudo/textos/humanizacao-textual/SKILL.md](https://github.com/zee-dash-one/z-skills/blob/main/conteudo/textos/humanizacao-textual/SKILL.md). Ao mudar esta skill, atualize também o arquivo no repo.
