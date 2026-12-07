@@ -129,4 +129,4 @@ Escreva para o leitor compreender a experiência, as decisões e suas consequên
 
 ---
 
-Cópia versionada desta skill: [z-skills/conteudo/escrita/artigo-longo-narrativo/SKILL.md](https://github.com/zee-dash-one/z-skills/blob/main/conteudo/escrita/artigo-longo-narrativo/SKILL.md). Ao mudar esta skill, atualize também o arquivo no repo.
+Cópia versionada desta skill: [z-skills/conteudo/textos/artigo-longo-narrativo/SKILL.md](https://github.com/zee-dash-one/z-skills/blob/main/conteudo/textos/artigo-longo-narrativo/SKILL.md). Ao mudar esta skill, atualize também o arquivo no repo.

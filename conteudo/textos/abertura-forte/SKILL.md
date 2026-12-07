@@ -71,4 +71,4 @@ Método adaptado de copywriting-hooks (samber/cc-skills, MIT) e lede-writer (ur-
 
 ---
 
-Cópia versionada desta skill: [z-skills/conteudo/escrita/abertura-forte/SKILL.md](https://github.com/zee-dash-one/z-skills/blob/main/conteudo/escrita/abertura-forte/SKILL.md). Ao mudar esta skill, atualize também o arquivo no repo.
+Cópia versionada desta skill: [z-skills/conteudo/textos/abertura-forte/SKILL.md](https://github.com/zee-dash-one/z-skills/blob/main/conteudo/textos/abertura-forte/SKILL.md). Ao mudar esta skill, atualize também o arquivo no repo.

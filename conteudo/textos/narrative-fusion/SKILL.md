@@ -55,4 +55,4 @@ O resultado deve apresentar fluidez, continuidade lógica, transições sutis, r
 **Princípio fundamental:** não apenas melhorar os trechos individualmente, mas transformar a relação entre eles. As ideias devem fluir, evoluir e se complementar naturalmente, preservando a intenção original e tornando a experiência de leitura mais orgânica e envolvente.
 ---
 
-Cópia versionada desta skill: [z-skills/conteudo/escrita/narrative-fusion/SKILL.md](https://github.com/zee-dash-one/z-skills/blob/main/conteudo/escrita/narrative-fusion/SKILL.md). Ao mudar esta skill, atualize também o arquivo no repo.
+Cópia versionada desta skill: [z-skills/conteudo/textos/narrative-fusion/SKILL.md](https://github.com/zee-dash-one/z-skills/blob/main/conteudo/textos/narrative-fusion/SKILL.md). Ao mudar esta skill, atualize também o arquivo no repo.

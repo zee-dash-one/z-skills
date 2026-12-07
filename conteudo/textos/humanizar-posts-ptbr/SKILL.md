@@ -50,4 +50,4 @@ Leia em voz alta. Pergunte: o que ainda soa máquina? Algo foi somado ou perdido
 
 ---
 
-Cópia versionada desta skill: [z-skills/conteudo/escrita/humanizar-posts-ptbr/SKILL.md](https://github.com/zee-dash-one/z-skills/blob/main/conteudo/escrita/humanizar-posts-ptbr/SKILL.md). Ao mudar esta skill, atualize também o arquivo no repo.
+Cópia versionada desta skill: [z-skills/conteudo/textos/humanizar-posts-ptbr/SKILL.md](https://github.com/zee-dash-one/z-skills/blob/main/conteudo/textos/humanizar-posts-ptbr/SKILL.md). Ao mudar esta skill, atualize também o arquivo no repo.

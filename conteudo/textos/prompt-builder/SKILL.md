@@ -27,4 +27,4 @@ Output: the prompt in English, structured in Markdown. Keep it short; every line
 
 ---
 
-Cópia versionada desta skill: [z-skills/conteudo/escrita/prompt-builder/SKILL.md](https://github.com/zee-dash-one/z-skills/blob/main/conteudo/escrita/prompt-builder/SKILL.md). Ao mudar esta skill, atualize também o arquivo no repo.
+Cópia versionada desta skill: [z-skills/conteudo/textos/prompt-builder/SKILL.md](https://github.com/zee-dash-one/z-skills/blob/main/conteudo/textos/prompt-builder/SKILL.md). Ao mudar esta skill, atualize também o arquivo no repo.

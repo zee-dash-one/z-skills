@@ -75,4 +75,4 @@ LinkedIn/Instagram post text (and captions) must pass the [humanizar-posts-ptbr]
 
 ---
 
-Cópia versionada desta skill: [z-skills/conteudo/escrita/writer-groq-routing/SKILL.md](https://github.com/zee-dash-one/z-skills/blob/main/conteudo/escrita/writer-groq-routing/SKILL.md). Ao mudar esta skill, atualize também o arquivo no repo.
+Cópia versionada desta skill: [z-skills/conteudo/textos/writer-groq-routing/SKILL.md](https://github.com/zee-dash-one/z-skills/blob/main/conteudo/textos/writer-groq-routing/SKILL.md). Ao mudar esta skill, atualize também o arquivo no repo.
