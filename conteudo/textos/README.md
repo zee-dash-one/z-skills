@@ -63,3 +63,9 @@ Escreve ou revisa o campo "O que fazer" / "Ações" de uma notícia de serviço:
 **[writer-groq-routing](writer-groq-routing/SKILL.md)**
 
 Escreve copy, rascunhos, títulos, threads ou transcrições via Groq, OpenRouter free ou SambaNova (operador Writer ou qualquer bot com o mesmo roteamento).
+
+## Guias
+
+**[Guia: notícia curta com nota 9,8](GUIA-NOTICIAS.md)**
+
+Encadeia apuração, resumo, desmistificação, ações, humanização e nota por notícia; inclui os quatro fluxos de notícia e a instalação no cérebro do bot.

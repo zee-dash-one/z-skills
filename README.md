@@ -4,6 +4,8 @@ Biblioteca de skills do ecossistema de bots do Hil (Z-ONE). Cada pasta tem um `S
 
 Esta cópia versionada é a referência. Cada skill usada pelos bots aponta para o arquivo correspondente aqui.
 
+**Para escolher o que usar em uma tarefa, comece pelo [Catálogo por tarefa](CATALOGO.md)**: ele agrupa skills e fluxos com links para os arquivos canônicos. O índice abaixo é o inventário por categoria. Quem não tem o catálogo à mão usa a skill [`escolher-skills`](operacao/escolher-skills/SKILL.md), com o mapa curto e as regras de decisão.
+
 **Como chegam aos bots.** Para os cérebros do CUBU (o Six, depois o da esposa), `z-server-01/scripts/cubu-chat-bot/cubu-brain-extras.py <container> [--box]` copia as skills, instala os fluxos (`fluxos/`) e **desliga as skills padrão do Hermes que mandam rodar comandos** (lista `NEEDS_TERMINAL`: o cérebro do CUBU não tem terminal; ex.: `google-workspace`). Esse script recusa as MALICEs; as skills do navegador das MALICEs vêm de `z-server-01/scripts/hermes/box-tools/skills/`. **Regras para escrever skills e fluxos:** curtas e só com o que o bot precisa; nomes e textos **sem o prefixo `cubu-`** (o filtro de saída do Thalamus os troca por "[detalhe interno omitido]"); assunto de ferramenta ou site fica só como skill, nunca no `SOUL.md`; nunca coloque senha, chave ou dado pessoal; a descrição (`description`) é o que faz o bot chamar a skill.
 
 ## Índice de skills
@@ -160,6 +162,10 @@ Gera clipes verticais (9:16) para YouTube/IG Shorts; só o operador Vídeo gera,
 
 Cria, muda, lista ou apaga um fluxo de trabalho (receita passo a passo) quando o usuário pede, ou quando uma tarefa se repete e vale virar fluxo.
 
+**[escolher-skills](operacao/escolher-skills/SKILL.md)**
+
+Decide quais skills e fluxos usar quando uma tarefa pede várias etapas (resumo, notícia, artigo, imagem, áudio, vídeo, pesquisa, arquivos, projeto ou operação); traz o mapa curto por tipo de tarefa e aponta o catálogo completo.
+
 **[google-agenda-e-email](operacao/google-agenda-e-email/SKILL.md)**
 
 Vê ou cria compromissos na agenda do usuário e busca e lê os e-mails dele (Google), pela API oficial, sem abrir o navegador.
@@ -220,6 +226,10 @@ trabalho**, onde o usuario liga e desliga cada um.
 | [Escrever post para redes sociais](fluxos/post-redes-sociais.md) | post ou legenda |
 | [Escrever e-mail profissional](fluxos/email-profissional.md) | e-mail ou mensagem formal |
 | [Resumir e organizar um texto](fluxos/resumir-e-organizar-texto.md) | resumo, topicos, lista de tarefas |
+| [Resumir notícia com fonte e data](fluxos/resumir-noticia.md) | resumo, manchete ou card de notícia checada |
+| [Escrever a desmistificação de uma notícia](fluxos/escrever-desmistificacao.md) | explicar o que um dado não quer dizer, sem alarme |
+| [Definir o que fazer na notícia](fluxos/definir-acoes-da-noticia.md) | ações práticas e técnicas a aplicar no texto |
+| [Avaliar notícias antes de publicar](fluxos/avaliar-noticias-antes-de-publicar.md) | nota por notícia, meta 9,8, e tabela final antes do ar |
 | [Entrar numa conta Google](fluxos/entrar-no-google.md) | login no Google com e-mail e senha pelo cofre (sem o bot ver) |
 | [Ler e resumir meus e-mails (Gmail)](fluxos/gmail.md) | ver, procurar, resumir ou responder e-mails pelo navegador do Computador; so le por padrao e pede confirmacao antes de enviar ou apagar |
 | [Ver e organizar minha agenda (Google Agenda)](fluxos/google-agenda.md) | agenda, compromissos, horarios livres; criar ou mudar so com confirmacao, sem convidados |
