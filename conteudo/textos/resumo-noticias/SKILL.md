@@ -24,9 +24,9 @@ Escreva em 3 a 5 frases, nesta ordem: **balanço com data e órgão** → **o qu
 ## Passos
 
 1. **Trave os fatos na fonte primária.** Confira número, data, órgão e URL antes de escrever. Se o texto vier de outra apuração, verifique de novo. (skills: pesquisa-na-web)
-2. **Reconstrua a progressão**, em vez de emendar frases soltas: dado → alcance local → ressalva. Use a fusão narrativa para ligar as ideias sem alterar a conclusão. (skills: narrative-fusion)
+2. **Reconstrua a progressão**, em vez de emendar frases soltas: dado → alcance local → ressalva. Use a fusão narrativa para ligar as ideias sem alterar a conclusão. (skills: sliding-narrative)
 3. **Escreva no tom do portal.** Números checáveis, verbos no indicativo, nada de "urgente", "pânico", "catástrofe", "última chance". Se o balanço for parcial, diga que é parcial.
-4. **Humanize por último.** Travam número, nome, data, link e ressalva; saem o contraste "não é X, é Y", as tríades forçadas e o fecho de camiseta. (skills: humanizar-posts-ptbr)
+4. **Humanize por último.** Travam número, nome, data, link e ressalva; saem o contraste "não é X, é Y", as tríades forçadas e o fecho de camiseta. (skills: humanizacao-textual)
 5. Se for preciso gerar rascunho antes da revisão, use o roteamento de escrita; a decisão editorial continua humana. (skills: writer-groq-routing)
 
 ## Critérios de aceite

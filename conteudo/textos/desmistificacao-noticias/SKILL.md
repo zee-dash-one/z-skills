@@ -29,8 +29,8 @@ A desmistificação não é um "fact-check" teatral. Ela faz três coisas em 2 a
 1. Leia a fonte e identifique exatamente onde o número ou o termo foi qualificado. A correção precisa apontar o trecho, não contradizer o manchete por impulso.
 2. Ajuste a densidade: mais Vetor B (causalidade, termo técnico do órgão), menos Vetor A (drama). A transição entre dado e erro deve ser suave. (skills: dialectical-vector)
 3. Pouse a correção no cotidiano do leitor — bairro, rua, nível do rio, validade do remédio, ponto de encontro — sem criar cena nova. A complexidade fica na lógica, não nas palavras. (skills: pait)
-4. Se o texto chegar em trechos soltos, reconstrua a continuidade antes de humanizar. (skills: narrative-fusion)
-5. Humanize: travam nome, número, data e ressalva; cai o tom de deboche, a tríade e o fecho de camiseta. (skills: humanizar-posts-ptbr)
+4. Se o texto chegar em trechos soltos, reconstrua a continuidade antes de humanizar. (skills: sliding-narrative)
+5. Humanize: travam nome, número, data e ressalva; cai o tom de deboche, a tríade e o fecho de camiseta. (skills: humanizacao-textual)
 
 ## Critérios de aceite
 

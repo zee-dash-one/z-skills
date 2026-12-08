@@ -31,7 +31,7 @@ A seção "O que fazer" é a parte que o leitor pode conferir. Ela não serve pa
 2. Ordene como receita curta: o que fazer antes, o que fazer durante, o que registrar depois. (skills: criar-fluxo)
 3. Escreva o critério de aceite de cada passo — "com endereço", "a cada seis meses", "antes de pedir ajuda", "com o número do protocolo". (skills: plan-and-breakdown)
 4. Dê o lastro doméstico sem criar anedota: a complexidade fica na lógica, não no jargão. (skills: pait)
-5. Humanize e confira se nenhum canal oficial caiu pelo caminho. (skills: humanizar-posts-ptbr)
+5. Humanize e confira se nenhum canal oficial caiu pelo caminho. (skills: humanizacao-textual)
 
 ## Critérios de aceite
 
