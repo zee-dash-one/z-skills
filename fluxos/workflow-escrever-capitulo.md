@@ -1,3 +1,7 @@
+---
+titulo: Escrever capitulos de livro
+quando: o usuario pedir para planejar, escrever ou revisar um capitulo de livro ou ebook
+---
 # Workflow — Escrever capítulos
 
 Fluxo para planejar, escrever e revisar capítulos em português brasileiro, inicialmente aplicado ao ebook **Reserva em Dia**. É um guia flexível: adaptar o ritmo e a estrutura ao conteúdo e sugerir ao autor outros padrões quando servirem melhor ao capítulo.
