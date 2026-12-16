@@ -55,6 +55,8 @@ O caminho completo está no [Guia: notícia curta com nota 9,8](conteudo/textos/
 | Prompt e estilo no Leonardo.ai | [leonardo-ai-prompts](midia/imagem/leonardo-ai-prompts/SKILL.md), [leonardo-ai](midia/imagem/leonardo-ai/SKILL.md) | [Gerar imagens](fluxos/gerar-imagens.md) | Image |
 | Upscale, remover fundo, Canvas, tokens | [leonardo-ai-edicao-e-tokens](midia/imagem/leonardo-ai-edicao-e-tokens/SKILL.md) | — | Image |
 | Gerar sprites de jogo | [image-visual-routing](midia/imagem/image-visual-routing/SKILL.md) (rota própria) | — | Image |
+| Imagem com texto preciso (logo, card, poster) | [ideogram-ai](midia/imagem/ideogram-ai/SKILL.md) | — | Image |
+| Geração rápida/iterativa com canvas em tempo real | [krea-ai](midia/imagem/krea-ai/SKILL.md) | — | Image |
 
 ## E. Áudio e vídeo
 
@@ -62,6 +64,8 @@ O caminho completo está no [Guia: notícia curta com nota 9,8](conteudo/textos/
 |---|---|---|---|
 | Narração curta (≤3 min) | [audio-elevenlabs-tts](midia/audio/audio-elevenlabs-tts/SKILL.md) | — | Áudio |
 | Jingle ou música curta | [suno-music-jingle](midia/audio/suno-music-jingle/SKILL.md) | — | Áudio |
+| Música completa (Suno) | [suno-ai](midia/audio/suno-ai/SKILL.md) | — | Áudio |
+| Música completa (Udio) | [udio-ai](midia/audio/udio-ai/SKILL.md) | — | Áudio |
 | Short 9:16 (YouTube/Instagram) | [video-shorts-routing](midia/video/video-shorts-routing/SKILL.md), [pixverse-video](midia/video/pixverse-video/SKILL.md), [google-ai-studio-veo](midia/video/google-ai-studio-veo/SKILL.md) | — | Video |
 | Vídeo de IA fora de Shorts | [video-shorts-routing](midia/video/video-shorts-routing/SKILL.md) para escolher a rota | — | Video |
 
@@ -86,6 +90,10 @@ O caminho completo está no [Guia: notícia curta com nota 9,8](conteudo/textos/
 | Criar/atualizar tarefa repetitiva (cron) | [opencode-cron-tarefas](operacao/opencode-cron-tarefas/SKILL.md) | — | Gandalf |
 | Avisar o Hil ou registrar cron executado | [opencode-notificacoes](operacao/opencode-notificacoes/SKILL.md) | — | Gandalf |
 | Ler ou manter a bio da pessoa no app | [perfil-da-pessoa](operacao/perfil-da-pessoa/SKILL.md) | — | Six, Malfoyd |
+| API Image/Video com free daily runs | [fal-ai](operacao/fal-ai/SKILL.md) | — | Image, Video |
+| API Gemini gratuita generosa | [google-ai-studio](operacao/google-ai-studio/SKILL.md) | — | Writer, Gandalf |
+| Router OpenAI-compatível multi-provedor | [huggingface-router](operacao/huggingface-router/SKILL.md) | — | Writer, Gandalf |
+| Modelos open-source (Llama, Qwen, DeepSeek) + FLUX | [together-ai](operacao/together-ai/SKILL.md) | — | Writer, Gandalf |
 
 ## H. Coordenação entre bots
 
