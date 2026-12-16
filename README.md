@@ -100,7 +100,7 @@ Transforma uma funcionalidade, correção ou objetivo técnico numa spec curta m
 
 **[pr-flow](engenharia/pr-flow/SKILL.md)**
 
-Abre, audita, revisa, faz merge ou release de um pull request quando o usuário pede; inclui um checklist curto de segurança.
+Padroniza nomes de branches e orienta a abertura, revisão, auditoria, merge e release de pull requests.
 
 **[smoke-test-entrega](engenharia/smoke-test-entrega/SKILL.md)**
 

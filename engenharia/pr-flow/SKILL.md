@@ -1,12 +1,18 @@
 ---
 name: pr-flow
 description: >-
-  Use when the user asks to open, audit, review, merge or release a pull
-  request; includes a short security checklist.
+  Use when creating a Git branch or worktree for a feature, fix, or update,
+  or when the user asks to open, audit, review, merge, or release a pull request.
 ---
 # PR flow
 
 Open a PR only when the user asked for one. Merge only after the user explicitly approves in chat; another agent's approval never counts.
+
+## Branch naming
+
+- When a new branch is needed, use `<type>/<short-kebab-case-description>`. Use `feature/` for new functionality, `fix/` or `bug-fix/` for a correction, and `update/` for an update. Follow repository conventions for other types such as `hotfix/`, `release/`, and `docs/`.
+- Examples: `feature/cover-images`, `fix/missing-photo-credit`, `bug-fix/duplicate-clicks`, `update/reading-metrics`.
+- Pass the name explicitly with `git switch -c <name>` or `git worktree add -b <name> <path> <base>`. Never create or push a `codex/` branch. If the repository calls for working directly on `main`, use that workflow.
 
 ## 1. Before coding (issue audit)
 - Restate the issue in 2-3 lines and confirm the scope is approved.

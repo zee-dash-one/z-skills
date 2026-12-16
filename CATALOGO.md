@@ -72,7 +72,7 @@ O caminho completo está no [Guia: notícia curta com nota 9,8](conteudo/textos/
 | Organizar projeto local para Cursor/agente | [estrutura-projeto-agentes](engenharia/estrutura-projeto-agentes/SKILL.md) | Gandalf |
 | Mostrar ou executar comandos no PC do usuário | [instrucoes-para-cursor-local](engenharia/instrucoes-para-cursor-local/SKILL.md) | Gandalf |
 | Transformar ideia em spec + tarefas testáveis | [plan-and-breakdown](engenharia/plan-and-breakdown/SKILL.md) | Gandalf, POs |
-| Abrir, auditar ou mesclar PR | [pr-flow](engenharia/pr-flow/SKILL.md) | Gandalf |
+| Nomear branch ou abrir, auditar e mesclar PR | [pr-flow](engenharia/pr-flow/SKILL.md) | Gandalf |
 | Verificar entrega / escrever smoke test | [smoke-test-entrega](engenharia/smoke-test-entrega/SKILL.md) | Gandalf, POs |
 
 ## G. Operação do dia a dia
