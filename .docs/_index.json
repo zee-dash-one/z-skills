@@ -1,0 +1,33 @@
+{
+ "format": "zk-index/1",
+ "generator": "zk 0.1.0",
+ "root": "z-skills",
+ "docs_dir": ".docs",
+ "budgets": {"index_bytes": 4096, "doc_bytes": 12288, "section_bytes": 6144},
+ "count": 1,
+ "tokens_total": 92,
+ "tags": {
+  "z-skills": ["z-skills"]
+ },
+ "docs": [
+  {
+   "id": "z-skills",
+   "path": ".docs/INDEX.md",
+   "title": "z-skills: mapa da documentação",
+   "summary": "Mapa dos documentos do projeto z-skills.",
+   "kind": "index",
+   "status": "stable",
+   "tags": [
+    "z-skills"
+   ],
+   "parent": null,
+   "children": [],
+   "updated": "2026-12-07",
+   "bytes": 319,
+   "tokens": 92,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 37, "summary": "Mapa da documentação. Cada documento novo entra na tabela abaixo."}
+   ]
+  }
+ ]
+}
