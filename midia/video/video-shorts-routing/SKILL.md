@@ -16,9 +16,9 @@ Only the **Video** operator generates video clips. Other agents orchestrate and 
 
 ## Engine
 
-1. **Default:** [PixVerse video](sand-workflow:pixverse-video) at `https://app.pixverse.ai/creation/video`.
+1. **Default:** [PixVerse video](../pixverse-video/SKILL.md) at `https://app.pixverse.ai/creation/video`.
    - Prefer **image-to-video**, mode **Image & Text**.
-2. **Fallback:** [Google AI Studio Veo](sand-workflow:google-ai-studio-veo) (**Veo 3.1**) only if PixVerse is blocked / credits fail, **or** the user explicitly asks for Veo.
+2. **Fallback:** [Google AI Studio Veo](../google-ai-studio-veo/SKILL.md) (**Veo 3.1**) only if PixVerse is blocked / credits fail, **or** the user explicitly asks for Veo.
 
 ## Still-first
 

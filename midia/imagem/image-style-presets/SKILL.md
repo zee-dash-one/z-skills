@@ -8,7 +8,7 @@ description: >-
 
 Use when the user asks for a visual style (or you need to pick one) before generating: advertising, anime/manga, realistic, comics/HQ, or kids/infantil.
 
-Only the Image operator generates. Pick the tool with [Image visual routing](sand-workflow:image-visual-routing), then apply the matching preset below in the prompt and UI settings.
+Only the Image operator generates. Pick the tool with [Image visual routing](../image-visual-routing/SKILL.md), then apply the matching preset below in the prompt and UI settings.
 
 Public style skills surveyed (none installable as Leonardo/TensorArt connectors):
 

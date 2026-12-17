@@ -13,8 +13,8 @@ Only the Image operator creates images. Other agents forward a brief and never g
 
 1. **Game sprites:** always SpriteCook at https://app.spritecook.ai/create?tab=create. Never use GenerateImage, Pika, Leonardo, or TensorArt for sprites.
 2. **Pika:** when the user asks for Pika, open https://create.pika.art Image Studio.
-3. **Leonardo:** when the user asks for Leonardo, follow [Leonardo AI](sand-workflow:leonardo-ai) at https://app.leonardo.ai/generate.
-4. **TensorArt:** when the user asks for TensorArt, follow [TensorArt](sand-workflow:tensorart) at https://tensor.art.
+3. **Leonardo:** when the user asks for Leonardo, follow [Leonardo AI](../leonardo-ai/SKILL.md) at https://app.leonardo.ai/generate.
+4. **TensorArt:** when the user asks for TensorArt, follow [TensorArt](../tensorart/SKILL.md) at https://tensor.art.
 5. **Krea:** when using the Krea connector, follow `krea-generate` (and marketing/motion skills as needed).
 6. **Other stills** (thumbnails, covers, carousels, posts) with no tool named: clear brief, then GenerateImage.
 
@@ -22,7 +22,7 @@ No real-person portraits on any route.
 
 ## Style
 
-When the ask names or implies a look (publicidade, anime/manga, realista, HQ/comics, infantil), apply [Image style presets](sand-workflow:image-style-presets) before generating.
+When the ask names or implies a look (publicidade, anime/manga, realista, HQ/comics, infantil), apply [Image style presets](../image-style-presets/SKILL.md) before generating.
 
 ## Brief before generating
 

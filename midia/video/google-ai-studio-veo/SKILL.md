@@ -17,7 +17,7 @@ When fidelity matters, start from a still the Image agent made or from an upload
 
 ## Engines (try in order for Shorts)
 
-1. **PixVerse** first ([PixVerse video](sand-workflow:pixverse-video)) — default Shorts path.
+1. **PixVerse** first ([PixVerse video](../pixverse-video/SKILL.md)) — default Shorts path.
 2. **Google Flow · Veo 3.1 Fast** — preferred Veo fallback when PixVerse lacks credits. URL: `https://flow.google.com` (labs.google/flow may redirect). Free Flow credits may apply; approve only free-credit generations; stop on payment/upgrade.
 3. **AI Studio · Veo 3.1** at `https://aistudio.google.com/prompts/new_video` — often locked behind Google AI Ultra or paid API key. Stop at upgrade wall; do not subscribe or paste a key.
 
