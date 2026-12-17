@@ -93,6 +93,7 @@ O caminho completo está no [Guia: notícia curta com nota 9,8](conteudo/textos/
 | API Image/Video com free daily runs | [fal-ai](operacao/fal-ai/SKILL.md) | — | Image, Video |
 | API Gemini gratuita generosa | [google-ai-studio](operacao/google-ai-studio/SKILL.md) | — | Writer, Gandalf |
 | Router OpenAI-compatível multi-provedor | [huggingface-router](operacao/huggingface-router/SKILL.md) | — | Writer, Gandalf |
+| Escolher combos do 9Router por tarefa usando Huggin Radar e z-cockpit (Six, MALICE, OpenCode, API da Anima) | [roteamento-9router-e-radar](operacao/roteamento-9router-e-radar/SKILL.md) | — | Six, MALICE, OpenCode, Anima |
 | Modelos open-source (Llama, Qwen, DeepSeek) + FLUX | [together-ai](operacao/together-ai/SKILL.md) | — | Writer, Gandalf |
 
 ## H. Coordenação entre bots

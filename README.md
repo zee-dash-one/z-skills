@@ -222,6 +222,10 @@ Pesquisa na internet e lê páginas públicas (notícias, documentação, preço
 
 Quando o Hil pede algo que outro bot vai executar: como a Malfoyd esclarece o pedido, roteia para o bot certo, junta os resultados e devolve ao Hil.
 
+**[roteamento-9router-e-radar](operacao/roteamento-9router-e-radar/SKILL.md)**
+
+Guia de decisão e operação para combos do 9Router (Six, MALICE, OpenCode e API da Anima), integrando rankings do Huggin Radar e ferramentas do z-cockpit (`#/9router`) por tipo de tarefa.
+
 **[senhas-no-cofre](operacao/senhas-no-cofre/SKILL.md)**
 
 Entra em sites com e-mail, usuário, senha ou código 2FA do usuário sem ver nem pedir esses valores, pela caixa de texto no chat, o cofre e a digitação direta no campo.
