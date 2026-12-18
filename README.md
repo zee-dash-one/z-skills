@@ -234,6 +234,38 @@ Entra em sites com e-mail, usuário, senha ou código 2FA do usuário sem ver ne
 
 Use Together AI para rodar modelos open-source (Llama, Qwen, DeepSeek) com free tier generoso.
 
+**[cerebras](operacao/cerebras/SKILL.md)**
+
+Use Cerebras para inferência ultra-rápida de Llama 3.1 70B/8B (free tier generoso).
+
+**[fireworks-ai](operacao/fireworks-ai/SKILL.md)**
+
+Use Fireworks AI para modelos open-source (Llama, Qwen, DeepSeek, Mixtral) com free tier.
+
+**[nebius-ai](operacao/nebius-ai/SKILL.md)**
+
+Use Nebius AI Studio para modelos open-source (Llama, Qwen, DeepSeek, FLUX) com free tier.
+
+**[novita-ai](operacao/novita-ai/SKILL.md)**
+
+Use Novita AI para LLM, image e video generation (free tier generoso, 1000+ modelos).
+
+**[deepinfra](operacao/deepinfra/SKILL.md)**
+
+Use DeepInfra para 100+ modelos open-source (Llama, Qwen, DeepSeek, FLUX, Whisper) com free tier.
+
+**[replicate](operacao/replicate/SKILL.md)**
+
+Use Replicate para rodar 1000+ modelos open-source via API (free tier, pay-per-second).
+
+**[perplexity-api](operacao/perplexity-api/SKILL.md)**
+
+Use Perplexity API (Sonar models) para busca + LLM com citações (free tier generoso).
+
+**[moonshot-ai](operacao/moonshot-ai/SKILL.md)**
+
+Use Moonshot AI (Kimi) para modelos de longo contexto (1M+ tokens) com free tier generoso.
+
 ### `projetos/devotio`
 
 **[devotio-decisao-reformada](projetos/devotio/devotio-decisao-reformada/SKILL.md)**

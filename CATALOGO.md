@@ -93,8 +93,15 @@ O caminho completo está no [Guia: notícia curta com nota 9,8](conteudo/textos/
 | API Image/Video com free daily runs | [fal-ai](operacao/fal-ai/SKILL.md) | — | Image, Video |
 | API Gemini gratuita generosa | [google-ai-studio](operacao/google-ai-studio/SKILL.md) | — | Writer, Gandalf |
 | Router OpenAI-compatível multi-provedor | [huggingface-router](operacao/huggingface-router/SKILL.md) | — | Writer, Gandalf |
-| Escolher combos do 9Router por tarefa usando Huggin Radar e z-cockpit (Six, MALICE, OpenCode, API da Anima) | [roteamento-9router-e-radar](operacao/roteamento-9router-e-radar/SKILL.md) | — | Six, MALICE, OpenCode, Anima |
 | Modelos open-source (Llama, Qwen, DeepSeek) + FLUX | [together-ai](operacao/together-ai/SKILL.md) | — | Writer, Gandalf |
+| Inferência ultra-rápida (Cerebras, Llama 3.1 70B/8B) | [cerebras](operacao/cerebras/SKILL.md) | — | Writer, Gandalf |
+| Modelos open-source (Fireworks, Llama, Qwen, DeepSeek) | [fireworks-ai](operacao/fireworks-ai/SKILL.md) | — | Writer, Gandalf |
+| Modelos open-source + FLUX (Nebius AI Studio) | [nebius-ai](operacao/nebius-ai/SKILL.md) | — | Writer, Gandalf, Image |
+| LLM + Image/Video (Novita AI, 1000+ modelos) | [novita-ai](operacao/novita-ai/SKILL.md) | — | Writer, Gandalf, Image, Video |
+| 100+ modelos open-source + FLUX + Whisper (DeepInfra) | [deepinfra](operacao/deepinfra/SKILL.md) | — | Writer, Gandalf, Image, Audio |
+| 1000+ modelos via API pay-per-second (Replicate) | [replicate](operacao/replicate/SKILL.md) | — | Writer, Gandalf, Image, Video, Audio |
+| Busca + LLM com citações (Perplexity Sonar) | [perplexity-api](operacao/perplexity-api/SKILL.md) | — | Writer, Gandalf, Tendências |
+| Longo contexto 1M+ tokens (Moonshot Kimi K2) | [moonshot-ai](operacao/moonshot-ai/SKILL.md) | — | Writer, Gandalf |
 
 ## H. Coordenação entre bots
 
