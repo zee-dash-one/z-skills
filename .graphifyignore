@@ -1,0 +1,44 @@
+# Graphify: exclusões só do grafo. Sintaxe igual à do .gitignore.
+# Não coletar caches, dependências, ambientes, artefatos gerados nem segredos.
+
+.git/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+node_modules/
+dist/
+build/
+coverage/
+graphify-out/
+.graphify/
+.tools/
+
+# Segredos e credenciais (o filtro nativo do Graphify também recusa estes nomes)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa
+id_ed25519
+.npmrc
+.pypirc
+.git-credentials
+credentials*.json
+service-account*.json
+client_secret_*
+
+# Caches de teste e bytecode
+*.pyc
+*.pyo
+
+# Binário/CLI do zk na raiz: ferramenta, não skill
+/zk
+

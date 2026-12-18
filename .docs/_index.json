@@ -4,9 +4,12 @@
  "root": "z-skills",
  "docs_dir": ".docs",
  "budgets": {"index_bytes": 4096, "doc_bytes": 12288, "section_bytes": 6144},
- "count": 1,
- "tokens_total": 92,
+ "count": 2,
+ "tokens_total": 1522,
  "tags": {
+  "catalogo": ["z-skills.graphify"],
+  "graphify": ["z-skills.graphify"],
+  "skills": ["z-skills.graphify"],
   "z-skills": ["z-skills"]
  },
  "docs": [
@@ -21,12 +24,58 @@
     "z-skills"
    ],
    "parent": null,
-   "children": [],
-   "updated": "2026-12-07",
-   "bytes": 319,
-   "tokens": 92,
+   "children": ["z-skills.graphify"],
+   "updated": "2026-12-18",
+   "bytes": 438,
+   "tokens": 126,
    "sections": [
-    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 37, "summary": "Mapa da documentação. Cada documento novo entra na tabela abaixo."}
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 71, "summary": "Mapa da documentação. Cada documento novo entra na tabela abaixo."}
+   ]
+  },
+  {
+   "id": "z-skills.graphify",
+   "path": ".docs/graphify.md",
+   "title": "Graphify: grafo local do catálogo de skills",
+   "summary": "Como instalar, gerar, consultar e remover o grafo Graphify de z-skills. Leia antes de mapear skills, fluxos e referências.",
+   "kind": "guide",
+   "status": "stable",
+   "tags": [
+    "graphify",
+    "skills",
+    "catalogo"
+   ],
+   "parent": "z-skills",
+   "children": [],
+   "updated": "2026-12-18",
+   "bytes": 4883,
+   "tokens": 1396,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 108,
+     "summary": "Grafo local do repositório z-skills, gerado com o CLI aberto Graphify (graphifyy 0.9.131). Serve para achar sobreposiçã…"
+    },
+    {"anchor": "instalar", "title": "Instalar", "level": 2, "tokens": 238, "summary": "Requisitos: Python 3.11.5 a 3.14 e uv (método oficial) ou um venv em .tools/graphify."},
+    {"anchor": "gerar", "title": "Gerar", "level": 2, "tokens": 164, "summary": "Na raiz:"},
+    {"anchor": "atualizar", "title": "Atualizar", "level": 2, "tokens": 79, "summary": "Depois de mudar skill, fluxo, referência ou script:"},
+    {"anchor": "consultar", "title": "Consultar", "level": 2, "tokens": 120, "summary": "tools/graphify/run.sh query \"humanizacao-textual\""},
+    {
+     "anchor": "inclusões-e-exclusões",
+     "title": "Inclusões e exclusões",
+     "level": 2,
+     "tokens": 210,
+     "summary": "Entram: SKILL.md, fluxos em fluxos/, referências e modelos em Markdown, README.md, CATALOGO.md, .docs/INDEX.md, scripts…"
+    },
+    {
+     "anchor": "limites",
+     "title": "Limites",
+     "level": 2,
+     "tokens": 281,
+     "summary": "Relação explícita: link Markdown texto vira aresta references EXTRACTED. Exemplo: CATALOGO.md → humanizacao-textual/SKI…"
+    },
+    {"anchor": "remover", "title": "Remover", "level": 2, "tokens": 94, "summary": "graphify uninstall --project --platform cursor"}
    ]
   }
  ]

@@ -2,6 +2,7 @@
 
 > **Antes de procurar nos docs: use `python3 zk find --q <termos>` (na raiz), não `grep -r`.** Depois
 > `python3 zk show <id> --toc` e `python3 zk show <id> --section <âncora>`.
+> Grafo local de skills e referências: `python3 zk show z-skills.graphify`. Gere com `tools/graphify/build.sh`.
 
 Projeto gerenciado pelo z-cockpit. As tarefas moram no cockpit, não em arquivos.
 
