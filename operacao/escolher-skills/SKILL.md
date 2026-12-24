@@ -24,6 +24,7 @@ Cada agente decide pelo **tipo de tarefa**, não pelo nome da skill. Se a tarefa
 | Narração, jingle, vídeo curto | `audio-elevenlabs-tts`, `suno-music-jingle`, `video-shorts-routing` |
 | Projeto, código, PR, entrega | `estrutura-projeto-agentes`, `plan-and-breakdown`, `pr-flow`, `smoke-test-entrega` |
 | Falta ferramenta, ou ligar um serviço | `conectar-ferramentas`; depois `servico-github`, `servico-notion`, `servico-supabase` ou `servico-cloudflare` |
+| Arquivo, projeto ou comando no PC da pessoa | `acesso-ao-pc` |
 | Arquivos, agenda, e-mail, login, cron | `meus-arquivos`, `google-agenda-e-email`, `senhas-no-cofre`, `opencode-cron-tarefas` |
 | Pedido do Hil para outro bot | `ponte-humana` |
 | Produto Devotio | `devotio-decisao-reformada`, `devotio-valores-nao-changelog` |
