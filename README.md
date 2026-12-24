@@ -174,6 +174,10 @@ Gera clipes verticais (9:16) para YouTube/IG Shorts; só o operador Vídeo gera,
 
 ### `operacao`
 
+**[acesso-ao-pc](operacao/acesso-ao-pc/SKILL.md)**
+
+Acha, lê e muda arquivos, cuida de projetos e roda comandos no computador que o usuário escolheu, com a permissão dele.
+
 **[criar-fluxo](operacao/criar-fluxo/SKILL.md)**
 
 Cria, muda, lista ou apaga um fluxo de trabalho (receita passo a passo) quando o usuário pede, ou quando uma tarefa se repete e vale virar fluxo.
