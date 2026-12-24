@@ -13,7 +13,7 @@ metadata:
 **Prefira esta ferramenta ao navegador**: é mais rápida e barata, e você nunca vê senha nem token (o servidor guarda e usa). Use o navegador só se o usuário preferir ou se o Google não estiver conectado e ele não quiser conectar.
 
 ## Começo
-1. Chame `status`. Se `connected` for falso, diga ao usuário para abrir o **painel da direita, Google, e tocar em Conectar** (leva um minuto). Não peça arquivo, chave nem senha: nada disso é preciso.
+1. Chame `status`. Se `connected` for falso, diga isso numa frase e termine com a linha `[abrir:google]`: o app a transforma no botão que abre a tela certa (leva um minuto). Não descreva o caminho. Não peça arquivo, chave nem senha: nada disso é preciso.
 2. `calendar` e `gmail` dizem o que ele liberou. Se `gmail` for falso, só a agenda funciona; para ler e-mails ele precisa reconectar marcando a leitura de e-mails.
 
 ## Ações
