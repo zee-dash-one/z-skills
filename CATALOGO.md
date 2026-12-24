@@ -85,6 +85,8 @@ O caminho completo está no [Guia: notícia curta com nota 9,8](conteudo/textos/
 |---|---|---|---|
 | Ver ou criar compromisso; buscar e ler e-mail | [google-agenda-e-email](operacao/google-agenda-e-email/SKILL.md) | [Ver e organizar minha agenda](fluxos/google-agenda.md), [Ler e resumir meus e-mails](fluxos/gmail.md) | Email, WhatsApp |
 | Guardar, ler ou enviar arquivo | [meus-arquivos](operacao/meus-arquivos/SKILL.md) | — | qualquer bot |
+| Descobrir ou ligar uma ferramenta que falta (MCP) | [conectar-ferramentas](operacao/conectar-ferramentas/SKILL.md) | — | Six |
+| Usar um serviço conectado | [servico-github](operacao/servico-github/SKILL.md), [servico-notion](operacao/servico-notion/SKILL.md), [servico-supabase](operacao/servico-supabase/SKILL.md), [servico-cloudflare](operacao/servico-cloudflare/SKILL.md) | — | Six |
 | Entrar em site com login/2FA sem ver a senha | [senhas-no-cofre](operacao/senhas-no-cofre/SKILL.md) | [Entrar numa conta Google](fluxos/entrar-no-google.md) | bots com Computador |
 | Criar, mudar ou apagar fluxo de trabalho | [criar-fluxo](operacao/criar-fluxo/SKILL.md) | — | Gandalf, Malfoyd |
 | Criar/atualizar tarefa repetitiva (cron) | [opencode-cron-tarefas](operacao/opencode-cron-tarefas/SKILL.md) | — | Gandalf |

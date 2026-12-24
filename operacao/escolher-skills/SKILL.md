@@ -1,7 +1,7 @@
 ---
 name: escolher-skills
 description: "Use quando uma tarefa pedir várias etapas e precisar decidir quais skills e fluxos de trabalho usar: resumo, notícia, artigo, imagem, áudio, vídeo, pesquisa, arquivos, projeto ou operação. O catálogo completo e linkado fica em z-skills/CATALOGO.md; aqui vai o mapa curto para decidir sem sair da conversa."
-version: 1.0.0
+version: 1.1.0
 author: Z Server
 license: MIT
 metadata:
@@ -23,6 +23,7 @@ Cada agente decide pelo **tipo de tarefa**, não pelo nome da skill. Se a tarefa
 | Imagem | fluxo Gerar imagens; skills `image-visual-routing`, `image-style-presets`, `leonardo-ai` |
 | Narração, jingle, vídeo curto | `audio-elevenlabs-tts`, `suno-music-jingle`, `video-shorts-routing` |
 | Projeto, código, PR, entrega | `estrutura-projeto-agentes`, `plan-and-breakdown`, `pr-flow`, `smoke-test-entrega` |
+| Falta ferramenta, ou ligar um serviço | `conectar-ferramentas`; depois `servico-github`, `servico-notion`, `servico-supabase` ou `servico-cloudflare` |
 | Arquivos, agenda, e-mail, login, cron | `meus-arquivos`, `google-agenda-e-email`, `senhas-no-cofre`, `opencode-cron-tarefas` |
 | Pedido do Hil para outro bot | `ponte-humana` |
 | Produto Devotio | `devotio-decisao-reformada`, `devotio-valores-nao-changelog` |

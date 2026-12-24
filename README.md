@@ -182,6 +182,10 @@ Cria, muda, lista ou apaga um fluxo de trabalho (receita passo a passo) quando o
 
 Decide quais skills e fluxos usar quando uma tarefa pede várias etapas (resumo, notícia, artigo, imagem, áudio, vídeo, pesquisa, arquivos, projeto ou operação); traz o mapa curto por tipo de tarefa e aponta o catálogo completo.
 
+**[conectar-ferramentas](operacao/conectar-ferramentas/SKILL.md)**
+
+Descobre qual ferramenta falta para um pedido, compara as opções, propõe a conexão, testa e retoma, sem pedir chave nem senha no chat.
+
 **[fal-ai](operacao/fal-ai/SKILL.md)**
 
 Use Fal.ai para image/video API (free daily runs, 1000+ modelos).
@@ -225,6 +229,22 @@ Quando o Hil pede algo que outro bot vai executar: como a Malfoyd esclarece o pe
 **[roteamento-9router-e-radar](operacao/roteamento-9router-e-radar/SKILL.md)**
 
 Guia de decisão e operação para combos do 9Router (Six, MALICE, OpenCode e API da Anima), integrando rankings do Huggin Radar e ferramentas do z-cockpit (`#/9router`) por tipo de tarefa.
+
+**[servico-cloudflare](operacao/servico-cloudflare/SKILL.md)**
+
+Consulta ou muda a conta Cloudflare do usuário (sites, DNS, Workers) pela conexão oficial.
+
+**[servico-github](operacao/servico-github/SKILL.md)**
+
+Lê ou muda issues, pull requests, arquivos e repositórios no GitHub do usuário pela conexão oficial.
+
+**[servico-notion](operacao/servico-notion/SKILL.md)**
+
+Procura, lê, cria e edita páginas e bases no Notion do usuário pela conexão oficial.
+
+**[servico-supabase](operacao/servico-supabase/SKILL.md)**
+
+Consulta um projeto Supabase do usuário (tabelas, erros, avisos); muda o banco só com pedido claro.
 
 **[senhas-no-cofre](operacao/senhas-no-cofre/SKILL.md)**
 
