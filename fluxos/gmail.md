@@ -1,5 +1,5 @@
 ---
-titulo: Ler, responder e organizar meus e-mails (Gmail)
+titulo: Ler e resumir meus e-mails (Gmail)
 quando: o usuario pedir para ver, ler, procurar, resumir, escrever, enviar, responder, arquivar ou apagar e-mails, ou perguntar o que chegou na caixa de entrada
 requer: computador
 ---
