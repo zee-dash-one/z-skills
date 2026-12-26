@@ -2,7 +2,7 @@
 name: tecnicas-acoes-noticias
 description: >-
   Use sempre que for escrever ou revisar o campo "O que fazer" / "Ações" de uma
-  notícia de serviço, sobretudo no Reserva em Dia. O pedido aparece como "quais
+  notícia de serviço, sobretudo no Preparo Urbano. O pedido aparece como "quais
   técnicas aplicar", "escreva as ações práticas", "o que o leitor deve fazer com
   essa informação". Entrega 2 a 5 passos verificáveis, com canal oficial quando a
   fonte traz um (40199, 199, Defesa Civil, Conab, ANA, prefeitura). Não é para

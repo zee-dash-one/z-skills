@@ -47,7 +47,7 @@ Em `scripts/`, Python 3 só com biblioteca padrão. Aceitam `.md` ou o `.txt` da
 | `build_review_docx.py` | entrega | .docx com alterações controladas e comentários a partir do log JSON |
 | `test_scripts.py` | todas | autoteste: `python3 test_scripts.py` |
 
-Os scripts pegam o mecânico. Referente quebrado, continuidade, lógica de cena e promessa do título só aparecem na leitura: é por isso que o checklist de cada etapa existe. Veja o que pegou e o que não pegou no [caso Reserva em Dia](exemplos/caso-reserva-em-dia.md).
+Os scripts pegam o mecânico. Referente quebrado, continuidade, lógica de cena e promessa do título só aparecem na leitura: é por isso que o checklist de cada etapa existe. Veja o que pegou e o que não pegou no [caso Preparo Urbano](exemplos/caso-preparo-urbano.md).
 
 ## Trocar, consultar, deixar ou escalar
 
@@ -86,7 +86,7 @@ Explique o porquê de cada mudança e aponte o padrão, não só a ocorrência (
 
 - `referencias/`: [estrutural](referencias/estrutural.md), [edicao-de-linha](referencias/edicao-de-linha.md), [voz](referencias/voz.md), [copidesque-ptbr](referencias/copidesque-ptbr.md), [prova](referencias/prova.md), [docx-controle-de-alteracoes](referencias/docx-controle-de-alteracoes.md), [obras-de-referencia](referencias/obras-de-referencia.md)
 - `modelos/`: briefing, folha de estilo, log de consultas, checklist de entrega, log JSON de exemplo
-- `exemplos/caso-reserva-em-dia.md`: primeiro teste real
+- `exemplos/caso-preparo-urbano.md`: primeiro teste real
 - `scripts/`: ver tabela acima
 - [ATRIBUICOES.md](ATRIBUICOES.md): fontes MIT e avisos de licença
 

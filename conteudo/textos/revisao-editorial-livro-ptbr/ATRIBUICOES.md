@@ -13,7 +13,7 @@ As licenças foram conferidas em 07/12/2026 no arquivo LICENSE de cada repositó
 
 **Fontes excluídas:** nenhuma. Os quatro repositórios têm licença MIT.
 
-**O que é original deste repositório:** todo o conteúdo de norma brasileira (Acordo de 2009, crase, regência, concordância, colocação pronominal, vícios, números e unidades, travessão e aspas), as obras de referência brasileiras, `check_copyedit.py`, `compare_sources.py`, `textutil.py`, os testes e o caso Reserva em Dia. O catálogo de marcas de IA vem da nossa skill `humanizacao-textual`, que credita as próprias fontes.
+**O que é original deste repositório:** todo o conteúdo de norma brasileira (Acordo de 2009, crase, regência, concordância, colocação pronominal, vícios, números e unidades, travessão e aspas), as obras de referência brasileiras, `check_copyedit.py`, `compare_sources.py`, `textutil.py`, os testes e o caso Preparo Urbano. O catálogo de marcas de IA vem da nossa skill `humanizacao-textual`, que credita as próprias fontes.
 
 ---
 

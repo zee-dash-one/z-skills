@@ -2,7 +2,7 @@
 name: resumo-noticias
 description: >-
   Use sempre que for escrever ou revisar o resumo de uma notícia curta e checada —
-  manchete, card de capa ou boletim do Reserva em Dia. O pedido normalmente vem como
+  manchete, card de capa ou boletim do Preparo Urbano. O pedido normalmente vem como
   "resuma esta notícia", "melhore o resumo", "prepare a manchete com fonte e data".
   Entrega 3 a 5 frases com fonte e data explícitas, tom calmo e nenhum número inventado.
   Não é para artigo longo, post de rede social nem tradução.

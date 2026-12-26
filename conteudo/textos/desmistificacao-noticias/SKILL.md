@@ -2,7 +2,7 @@
 name: desmistificacao-noticias
 description: >-
   Use sempre que for escrever ou revisar o campo "Desmistificação" de uma notícia —
-  especialmente no Reserva em Dia, quando a manchete traz um número parcial, uma
+  especialmente no Preparo Urbano, quando a manchete traz um número parcial, uma
   suspeita, um projeto ainda não em vigor ou uma recomendação que virou boato.
   O pedido costuma vir como "desmistifique", "explique o que esse dado não quer dizer"
   ou "tire o alarme dessa notícia". Corrige a interpretação errada com tom calmo,

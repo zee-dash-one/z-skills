@@ -24,7 +24,7 @@ Escreve, revisa ou reescreve artigos longos para LinkedIn Artigos, Medium e blog
 
 **[desmistificacao-noticias](conteudo/textos/desmistificacao-noticias/SKILL.md)**
 
-Escreve ou revisa o campo "Desmistificação" de uma notícia (especialmente no Reserva em Dia) quando a manchete traz número parcial, suspeita ou recomendação que virou boato; corrige a interpretação errada com tom calmo, sem inventar fato.
+Escreve ou revisa o campo "Desmistificação" de uma notícia (especialmente no Preparo Urbano) quando a manchete traz número parcial, suspeita ou recomendação que virou boato; corrige a interpretação errada com tom calmo, sem inventar fato.
 
 **[dialectical-vector](conteudo/textos/dialectical-vector/SKILL.md)**
 
@@ -52,7 +52,7 @@ Testa, pontua e dá nota por notícia antes de publicar (ex.: 9,8/10) com a rubr
 
 **[resumo-noticias](conteudo/textos/resumo-noticias/SKILL.md)**
 
-Escreve ou revisa o resumo de uma notícia curta e checada (manchete, card de capa, boletim do Reserva em Dia): 3 a 5 frases com fonte e data explícitas, tom calmo e nenhum número inventado.
+Escreve ou revisa o resumo de uma notícia curta e checada (manchete, card de capa, boletim do Preparo Urbano): 3 a 5 frases com fonte e data explícitas, tom calmo e nenhum número inventado.
 
 **[revisao-editorial-livro-ptbr](conteudo/textos/revisao-editorial-livro-ptbr/SKILL.md)**
 
