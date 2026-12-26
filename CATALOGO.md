@@ -27,7 +27,7 @@ Escolha pela **tarefa**, não pela pasta. Este índice é a forma legível e lin
 | Gerar rascunho em provedor gratuito | [writer-groq-routing](conteudo/textos/writer-groq-routing/SKILL.md) | — | Writer |
 | Resumir texto colado, tirar tópicos ou lista de tarefas | [meus-arquivos](operacao/meus-arquivos/SKILL.md) | [Resumir e organizar um texto](fluxos/resumir-e-organizar-texto.md) | qualquer bot |
 
-## B. Notícia checada (Reserva em Dia)
+## B. Notícia checada (Preparo Urbano)
 
 O caminho completo está no [Guia: notícia curta com nota 9,8](conteudo/textos/GUIA-NOTICIAS.md).
 

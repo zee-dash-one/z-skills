@@ -31,7 +31,7 @@ node conteudo/textos/qualidade-noticias/scripts/avaliar-noticias.mjs baseline.js
 
 Os dois JSONs precisam ter `noticias[]` com `slug`, `resumo`, `desmistificacao` e `acoes`. O script imprime a nota de cada notícia e sai com código 1 se alguma ficar abaixo da meta. Critérios: fidelidade, fonte, data, 4w, tom, correção, escopo, técnica, oficial e coesão — todos de 0 a 10, média simples.
 
-Exemplo real: a Edição #1 do Reserva em Dia passou de menor nota 7,00 para 10,00 nas 11 notícias. Os arquivos estão em `custo-zero/produtos/reserva-em-dia/portal/modulos/noticias/app/conteudo/avaliacao-98/`.
+Exemplo real: a Edição #1 do Preparo Urbano passou de menor nota 7,00 para 10,00 nas 11 notícias. Os arquivos estão em `preparo-urbano/produtos/preparo-urbano/portal/modulos/noticias/app/conteudo/avaliacao-98/`.
 
 ## Instalação e ativação
 

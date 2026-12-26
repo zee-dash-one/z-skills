@@ -44,4 +44,4 @@ O objetivo é uma nota verificável para **cada** notícia, não uma média que 
 
 A rubrica verifica regras formais e travamento de fatos. Ela **não** julga se a interpretação da fonte é correta, se a fonte é confiável ou se o texto é adequado ao momento. Para isso existe a revisão humana. Nunca use a nota como autorização de publicação.
 
-No portal Reserva em Dia, os dados e a proposta avaliada em 24/11/2026 ficam em `produtos/reserva-em-dia/portal/modulos/noticias/app/conteudo/avaliacao-98/`; o mesmo avaliador está versionado em `tools/avaliar-noticias.mjs` naquele módulo.
+No portal Preparo Urbano, os dados e a proposta avaliada em 24/11/2026 ficam em `produtos/preparo-urbano/portal/modulos/noticias/app/conteudo/avaliacao-98/`; o mesmo avaliador está versionado em `tools/avaliar-noticias.mjs` naquele módulo.
