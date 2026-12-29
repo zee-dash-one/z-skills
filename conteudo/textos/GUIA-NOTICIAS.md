@@ -2,6 +2,8 @@
 
 Este guia liga as quatro skills e os quatro fluxos de editoria adicionados ao acervo em 25/11/2026. Ele complementa as linhas da tabela no `README.md`; o detalhe de cada regra está no `SKILL.md` correspondente.
 
+Para escolher as pautas do Preparo Urbano antes da redação, use [Reservo](reservo/SKILL.md) na triagem e no corte por setor.
+
 ## Ordem de trabalho
 
 1. **Apurar** — `pesquisa-na-web` confirma número, data, órgão e URL na fonte primária.

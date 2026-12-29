@@ -33,6 +33,7 @@ O caminho completo está no [Guia: notícia curta com nota 9,8](conteudo/textos/
 
 | Tarefa | Skills | Fluxo | Quem costuma usar |
 |---|---|---|---|
+| Avaliar pautas do Preparo Urbano e corrigir a MALICE na triagem ou no corte por setor | [reservo](conteudo/textos/reservo/SKILL.md) | — | Reservo, editor |
 | Resumir notícia, manchete ou card | [pesquisa-na-web](operacao/pesquisa-na-web/SKILL.md), [resumo-noticias](conteudo/textos/resumo-noticias/SKILL.md), [sliding-narrative](conteudo/textos/sliding-narrative/SKILL.md), [humanizacao-textual](conteudo/textos/humanizacao-textual/SKILL.md) | [Resumir notícia com fonte e data](fluxos/resumir-noticia.md) | Writer, Tendências |
 | Explicar o que um dado não quer dizer | [desmistificacao-noticias](conteudo/textos/desmistificacao-noticias/SKILL.md), [dialectical-vector](conteudo/textos/dialectical-vector/SKILL.md), [pait](conteudo/textos/pait/SKILL.md), [humanizacao-textual](conteudo/textos/humanizacao-textual/SKILL.md) | [Escrever a desmistificação de uma notícia](fluxos/escrever-desmistificacao.md) | Writer |
 | Definir ações práticas / "O que fazer" | [criar-fluxo](operacao/criar-fluxo/SKILL.md), [plan-and-breakdown](engenharia/plan-and-breakdown/SKILL.md), [tecnicas-acoes-noticias](conteudo/textos/tecnicas-acoes-noticias/SKILL.md), [pait](conteudo/textos/pait/SKILL.md), [humanizacao-textual](conteudo/textos/humanizacao-textual/SKILL.md) | [Definir o que fazer na notícia](fluxos/definir-acoes-da-noticia.md) | Writer, Marketing |
@@ -95,6 +96,7 @@ O caminho completo está no [Guia: notícia curta com nota 9,8](conteudo/textos/
 | Ler ou manter a bio da pessoa no app | [perfil-da-pessoa](operacao/perfil-da-pessoa/SKILL.md) | — | Six, Malfoyd |
 | API Image/Video com free daily runs | [fal-ai](operacao/fal-ai/SKILL.md) | — | Image, Video |
 | API Gemini gratuita generosa | [google-ai-studio](operacao/google-ai-studio/SKILL.md) | — | Writer, Gandalf |
+| Escolher modelos e provedores do 9Router com o Huggin Radar | [roteamento-9router-e-radar](operacao/roteamento-9router-e-radar/SKILL.md) | — | Six, MALICE |
 | Router OpenAI-compatível multi-provedor | [huggingface-router](operacao/huggingface-router/SKILL.md) | — | Writer, Gandalf |
 | Modelos open-source (Llama, Qwen, DeepSeek) + FLUX | [together-ai](operacao/together-ai/SKILL.md) | — | Writer, Gandalf |
 | Inferência ultra-rápida (Cerebras, Llama 3.1 70B/8B) | [cerebras](operacao/cerebras/SKILL.md) | — | Writer, Gandalf |

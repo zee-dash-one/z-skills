@@ -50,6 +50,10 @@ Escreve, refina ou testa um prompt ou system prompt para outra LLM ou agente usa
 
 Testa, pontua e dá nota por notícia antes de publicar (ex.: 9,8/10) com a rubrica de 10 critérios e o avaliador incluído; não substitui a revisão humana.
 
+**[reservo](conteudo/textos/reservo/SKILL.md)**
+
+Avalia as pautas do Preparo Urbano na triagem e no corte por setor, compara as sugestões da MALICE e justifica as mudanças com foco na família e no produto.
+
 **[resumo-noticias](conteudo/textos/resumo-noticias/SKILL.md)**
 
 Escreve ou revisa o resumo de uma notícia curta e checada (manchete, card de capa, boletim do Preparo Urbano): 3 a 5 frases com fonte e data explícitas, tom calmo e nenhum número inventado.
