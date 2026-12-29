@@ -2,7 +2,7 @@
 
 Este guia liga as quatro skills e os quatro fluxos de editoria adicionados ao acervo em 25/11/2026. Ele complementa as linhas da tabela no `README.md`; o detalhe de cada regra está no `SKILL.md` correspondente.
 
-Para escolher as pautas do Preparo Urbano antes da redação, use [Reservo](reservo/SKILL.md) na triagem e no corte por setor.
+Use [Reservo](reservo/SKILL.md) para escolher as pautas do Preparo Urbano na triagem e no corte. Depois da geração, siga a [triagem tríplice](reservo/references/triplice.md) para revisar os três campos. Cada nota vai de 1 a 5 e tem parecer próprio. A rubrica de qualidade de 0 a 10 é uma avaliação separada.
 
 ## Ordem de trabalho
 

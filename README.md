@@ -52,7 +52,7 @@ Testa, pontua e dá nota por notícia antes de publicar (ex.: 9,8/10) com a rubr
 
 **[reservo](conteudo/textos/reservo/SKILL.md)**
 
-Avalia as pautas do Preparo Urbano na triagem e no corte por setor, compara as sugestões da MALICE e justifica as mudanças com foco na família e no produto.
+Seleciona pautas do Preparo Urbano na triagem e no corte. Na triagem tríplice, revisa Resumo, Desmistificação e Na Prática, dá uma nota por campo e justifica as mudanças à MALICE.
 
 **[resumo-noticias](conteudo/textos/resumo-noticias/SKILL.md)**
 

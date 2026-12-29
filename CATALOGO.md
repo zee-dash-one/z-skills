@@ -33,7 +33,7 @@ O caminho completo está no [Guia: notícia curta com nota 9,8](conteudo/textos/
 
 | Tarefa | Skills | Fluxo | Quem costuma usar |
 |---|---|---|---|
-| Avaliar pautas do Preparo Urbano e corrigir a MALICE na triagem ou no corte por setor | [reservo](conteudo/textos/reservo/SKILL.md) | — | Reservo, editor |
+| Avaliar pautas do Preparo Urbano e revisar a MALICE na triagem, no corte por setor e na triagem tríplice | [reservo](conteudo/textos/reservo/SKILL.md) | — | Reservo, editor |
 | Resumir notícia, manchete ou card | [pesquisa-na-web](operacao/pesquisa-na-web/SKILL.md), [resumo-noticias](conteudo/textos/resumo-noticias/SKILL.md), [sliding-narrative](conteudo/textos/sliding-narrative/SKILL.md), [humanizacao-textual](conteudo/textos/humanizacao-textual/SKILL.md) | [Resumir notícia com fonte e data](fluxos/resumir-noticia.md) | Writer, Tendências |
 | Explicar o que um dado não quer dizer | [desmistificacao-noticias](conteudo/textos/desmistificacao-noticias/SKILL.md), [dialectical-vector](conteudo/textos/dialectical-vector/SKILL.md), [pait](conteudo/textos/pait/SKILL.md), [humanizacao-textual](conteudo/textos/humanizacao-textual/SKILL.md) | [Escrever a desmistificação de uma notícia](fluxos/escrever-desmistificacao.md) | Writer |
 | Definir ações práticas / "O que fazer" | [criar-fluxo](operacao/criar-fluxo/SKILL.md), [plan-and-breakdown](engenharia/plan-and-breakdown/SKILL.md), [tecnicas-acoes-noticias](conteudo/textos/tecnicas-acoes-noticias/SKILL.md), [pait](conteudo/textos/pait/SKILL.md), [humanizacao-textual](conteudo/textos/humanizacao-textual/SKILL.md) | [Definir o que fazer na notícia](fluxos/definir-acoes-da-noticia.md) | Writer, Marketing |

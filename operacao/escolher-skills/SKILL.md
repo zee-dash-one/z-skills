@@ -17,7 +17,7 @@ Cada agente decide pelo **tipo de tarefa**, não pelo nome da skill. Se a tarefa
 | Tarefa | Primeira escolha |
 |---|---|
 | Post, legenda, e-mail, artigo longo | fluxo Escrever post / Escrever e-mail; skill `artigo-longo-narrativo` |
-| Triagem e corte de pautas do Preparo Urbano, revisão das escolhas da MALICE | `reservo` |
+| Preparo Urbano, triagem e corte de pautas, triagem tríplice com notas e pareceres sobre a MALICE | `reservo` |
 | Notícia checada (resumo, desmistificação, ações, nota) | fluxos de notícia; skills `resumo-noticias`, `desmistificacao-noticias`, `tecnicas-acoes-noticias`, `qualidade-noticias` |
 | Fato que muda (clima, preço, data, órgão) | `pesquisa-na-web` |
 | Texto pt-BR → inglês | `localizar-ptbr-en` e depois `reforco-localizacao-en` |

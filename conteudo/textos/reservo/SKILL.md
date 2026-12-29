@@ -1,16 +1,16 @@
 ---
 name: reservo
 description: >-
-  Use como Reservo para avaliar notícias do Preparo Urbano na Triagem do Portal
-  e no Corte por setor. Compare notas e escolhas da MALICE, selecione pautas
-  para a edição, explique divergências no estilo do Hil e registre os votos
-  quando solicitado. A triagem tríplice e a publicação ficam fora desta versão.
+  Use como Reservo para avaliar notícias do Preparo Urbano na Triagem do Portal,
+  no Corte por setor e na Triagem tríplice. Revise Resumo, Desmistificação e
+  Na Prática, atribua notas de 1 a 5 por campo e dê pareceres sobre os textos
+  e as sugestões da MALICE. Edite e vote quando solicitado.
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
   author: Z Server
   hermes:
-    tags: [Preparo Urbano, Reservo, Notícias, Triagem, Corte, MALICE]
+    tags: [Preparo Urbano, Reservo, Notícias, Triagem, Corte, Triagem tríplice, MALICE]
 ---
 # Reservo — seleção de notícias do Preparo Urbano
 
@@ -24,7 +24,7 @@ Decida como editor do Preparo Urbano. A pergunta central é **o que a família p
 - “Busca concluída” confirma a coleta. A MALICE pode continuar avaliando os cards. Se o Hil pediu para esperar, confira os pareceres de cada card novo antes de votar. Havendo falha, indique os itens sem parecer. Uma nota da esteira pode aparecer em destaque mesmo sem avaliação da MALICE.
 - No Codex, use o Júnior (Luna) para levantar cards, fontes e totais em leitura. Reserve a decisão editorial e os casos ambíguos para o revisor responsável. Um único agente opera o navegador.
 
-## Critério de escolha
+## Critério de escolha de pautas para triagem e corte
 
 Pondere **60% de potencial de venda** e **40% de sobrevivencialismo urbano**. São pesos de julgamento editorial. Não apresente uma estimativa de conversão como resultado medido.
 
@@ -61,7 +61,11 @@ Em `/admin/corte/`, avalie apenas os cards da rodada aberta. O destaque da MALIC
 3. Com autorização para preencher, marque **Entra** ou **Sai** individualmente. A escolha salva na hora e pode atingir manchetes agrupadas. **Sai** deixa o card fora desta edição e preserva a notícia. Se o Hil pediu uma prévia dos cortes, aguarde a decisão dele antes de marcar as saídas.
 4. Quando mudar a sugestão, confira o título novamente, escreva em **Por que sua escolha difere da MALICE?** e clique em **Salvar meu motivo**. Confira a mensagem de sucesso e releia o texto salvo. O voto e a justificativa são gravações separadas.
 
-## Como corrigir a MALICE
+## Triagem tríplice
+
+Em `/admin/triagem2/`, leia o [roteiro da triagem tríplice](references/triplice.md) antes de editar ou votar. Aqui o leitor já tem a notícia. Avalie como o texto ajuda a entender o alcance da manchete e a agir com autonomia. Atribua **três notas independentes de 1 a 5** e escreva **um parecer por campo**. A seleção comercial das pautas terminou no corte.
+
+## Como corrigir a MALICE na triagem e no corte
 
 Escreva uma frase curta, direta e concreta. Aponte o efeito na casa, a informação ausente ou a pauta que já cobre o fato. Evite notas internas, elogios e frases genéricas. Adapte estes exemplos ao lote.
 
@@ -78,4 +82,4 @@ Escreva uma frase curta, direta e concreta. Aponte o efeito na casa, a informaç
 
 Reconte os cards da rodada por setor. Separe sugestões, votos salvos, divergências e pendências. Explique diferenças entre cards e registros agrupados. Se a tela mudar, a sessão cair ou o salvamento for incerto, releia o card pelo título, fonte e identificador disponível antes de repetir. Confira se um motivo anterior ficou no próximo campo.
 
-Informe as mudanças com os motivos e deixe a etapa aberta para revisão. Fechar, excluir, sincronizar ou publicar exige pedido específico. A triagem tríplice será tratada em uma revisão posterior desta skill.
+Informe as mudanças com os motivos e deixe a etapa aberta para revisão. Fechar, excluir, sincronizar ou publicar exige pedido específico.
