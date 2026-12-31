@@ -93,14 +93,14 @@ Opcional (se útil): `model` (`provider/model`), `auto` (bool), `format` (`defau
 
 ```json
 {
-  "id": "checagem-diaria-custo-zero",
-  "name": "Checagem diária custo-zero",
+  "id": "checagem-diaria-preparo-urbano",
+  "name": "Checagem diária preparo-urbano",
   "enabled": true,
   "schedule": "30 8 * * *",
-  "workdir": "/data/git/z-one/custo-zero",
-  "paths": ["/data/git/z-one/custo-zero/README.md", "/data/git/z-one/custo-zero/automacao"],
-  "summary": "Revisar mudanças e pendências do projeto custo-zero",
-  "prompt": "Analise o estado atual do repositório em /data/git/z-one/custo-zero, foque em README.md e automacao/, liste mudanças recentes, pendências e próximos passos objetivos. Não altere arquivos nem execute deploy/restart."
+  "workdir": "/data/git/z-one/preparo-urbano",
+  "paths": ["/data/git/z-one/preparo-urbano/README.md", "/data/git/z-one/preparo-urbano/automacao"],
+  "summary": "Revisar mudanças e pendências do projeto preparo-urbano",
+  "prompt": "Analise o estado atual do repositório em /data/git/z-one/preparo-urbano, foque em README.md e automacao/, liste mudanças recentes, pendências e próximos passos objetivos. Não altere arquivos nem execute deploy/restart."
 }
 ```
 
