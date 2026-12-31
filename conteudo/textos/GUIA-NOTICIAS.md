@@ -2,9 +2,20 @@
 
 Este guia liga as quatro skills e os quatro fluxos de editoria adicionados ao acervo em 25/11/2026. Ele complementa as linhas da tabela no `README.md`; o detalhe de cada regra está no `SKILL.md` correspondente.
 
-Use [Reservo](reservo/SKILL.md) para escolher as pautas do Preparo Urbano na triagem e no corte. Depois da geração, siga a [triagem tríplice](reservo/references/triplice.md) para revisar os três campos. Cada nota vai de 1 a 5 e tem parecer próprio. A rubrica de qualidade de 0 a 10 é uma avaliação separada.
+## Fila editorial do Preparo Urbano
 
-## Ordem de trabalho
+Use o [workflow da fila](../../fluxos/fila-noticias-preparo-urbano.md) para iniciar ou retomar uma edição. O [Reservo](reservo/SKILL.md) confere a coleta e indica a etapa. Carregue uma skill por vez.
+
+| Passo | O que conferir |
+|---|---|
+| 2 e 3 | [Triagem](reservo-triagem/SKILL.md) e concordância dos rótulos com os votos do Hil |
+| 4 e 5 | [Corte](reservo-corte/SKILL.md) e concordância sobre quem entra ou sai |
+| 6 e 7 | [Tríplice](reservo-triplice/SKILL.md) e notas de 1 a 5 com parecer por campo |
+| 8 | [Entrega](reservo-entrega/SKILL.md) com o balanço e as pendências da edição |
+
+A mesma skill de [estudos](reservo-estudos/SKILL.md) confere cada fechamento. Para redigir ou testar uma seleção antes da publicação, use o roteiro abaixo. A rubrica de 0 a 10 é separada dos estudos.
+
+## Redação e qualidade antes de publicar
 
 1. **Apurar** — `pesquisa-na-web` confirma número, data, órgão e URL na fonte primária.
 2. **Resumo** — `resumo-noticias` escreve 3–5 frases: dado com data → alcance local → ressalva.

@@ -42,7 +42,27 @@ Testa, pontua e dá nota por notícia antes de publicar (ex.: 9,8/10) com a rubr
 
 **[reservo](reservo/SKILL.md)**
 
-Seleciona pautas do Preparo Urbano na triagem e no corte. Na triagem tríplice, revisa Resumo, Desmistificação e Na Prática, dá uma nota por campo e justifica as mudanças à MALICE.
+Confere a coleta, identifica pendências da MALICE e encaminha o próximo passo da fila do Preparo Urbano.
+
+**[reservo-triagem](reservo-triagem/SKILL.md)**
+
+Classifica as pautas do Portal, justifica divergências e confere o lote antes de fechar.
+
+**[reservo-corte](reservo-corte/SKILL.md)**
+
+Seleciona entradas e saídas por setor e confere os motivos das mudanças.
+
+**[reservo-triplice](reservo-triplice/SKILL.md)**
+
+Dá nota e parecer por campo e explica cada correção nos textos da MALICE.
+
+**[reservo-estudos](reservo-estudos/SKILL.md)**
+
+Confere os três estudos por edição, a cobertura dos modelos e a comparação com o Hil.
+
+**[reservo-entrega](reservo-entrega/SKILL.md)**
+
+Consolida os resultados da edição, as pendências e a passagem para a pré-publicação.
 
 **[resumo-noticias](resumo-noticias/SKILL.md)**
 
@@ -72,4 +92,4 @@ Escreve copy, rascunhos, títulos, threads ou transcrições via Groq, OpenRoute
 
 **[Guia: notícia curta com nota 9,8](GUIA-NOTICIAS.md)**
 
-Encadeia apuração, resumo, desmistificação, ações, humanização e nota por notícia; inclui os quatro fluxos de notícia e a instalação no cérebro do bot.
+Reúne os fluxos de redação e qualidade e indica a esteira do Reservo para seleção, revisão e estudos por edição.

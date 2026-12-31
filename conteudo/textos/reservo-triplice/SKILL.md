@@ -1,6 +1,19 @@
+---
+name: reservo-triplice
+description: >-
+  Revise a Triagem tríplice do Preparo Urbano. Dê três notas de 1 a 5 e três pareceres sobre a MALICE, com justificativa para cada texto alterado.
+license: MIT
+metadata:
+  version: "1.0.0"
+  author: Z Server
+  hermes:
+    tags: [Preparo Urbano, Reservo, Notícias, MALICE]
+---
 # Triagem tríplice do Preparo Urbano
 
 Ajude o leitor a interpretar a notícia e decidir o que fazer, mesmo que a situação anunciada não se concretize. A tarefa é editorial. Deixe a apuração da veracidade para uma etapa própria. Preserve atribuições, hipóteses, datas e incertezas. Confira a segurança de qualquer instrução que acrescentar, sobretudo em emergências.
+
+Antes de começar, reconcilie as pautas aceitas no corte com os registros de texto. Um grupo pode gerar mais de uma notícia. Separe textos em geração, propostas incompletas, rascunhos e confirmações. Se faltarem propostas, informe os IDs e campos. Em consulta, pare no diagnóstico. Não atribua à MALICE uma resposta que ela não deu.
 
 ## Leia como o leitor
 
@@ -47,3 +60,5 @@ Manchete sobre o Pix de um banco que voltou depois de seis dias de interrupção
 3. Com pedido de edição, clique no texto ou em **Editar**. Preencha **Por que o texto precisava mudar?** e salve. Confira o selo **editado** e releia. O texto do editor passa a valer para o site. O original fica no histórico. O limite é de 2.500 caracteres por texto e 1.000 por justificativa ou parecer.
 4. Confira as três notas e os três campos **Seu parecer** antes de **Confirmar as 3 notas**. A confirmação tira a notícia da fila. Confira o contador e o próximo título. Em caso de falha ou conflito, releia o estado salvo antes de repetir. Títulos iguais podem corresponder a períodos diferentes.
 5. Informe notícias confirmadas, notas, pareceres, edições justificadas e pendências. Sinalize alertas vencidos e repetições para a seleção. A sugestão de publicação considera o mínimo por campo, atualmente 3. Preserve a nota merecida. Concluir a tríplice deixa a escolha da edição para uma etapa separada.
+
+Ao terminar, passe a `reservo-estudos` o corte, os totais de notícias esperadas e confirmadas, de notas e de pareceres por campo e os IDs com pendências. Conte como confirmada apenas a notícia salva com as três notas. Uma fila vazia isolada não prova que a geração terminou.

@@ -52,7 +52,27 @@ Testa, pontua e dá nota por notícia antes de publicar (ex.: 9,8/10) com a rubr
 
 **[reservo](conteudo/textos/reservo/SKILL.md)**
 
-Seleciona pautas do Preparo Urbano na triagem e no corte. Na triagem tríplice, revisa Resumo, Desmistificação e Na Prática, dá uma nota por campo e justifica as mudanças à MALICE.
+Confere a coleta, identifica pendências da MALICE e encaminha o próximo passo da fila do Preparo Urbano.
+
+**[reservo-triagem](conteudo/textos/reservo-triagem/SKILL.md)**
+
+Classifica as pautas do Portal, justifica divergências e confere o lote antes de fechar.
+
+**[reservo-corte](conteudo/textos/reservo-corte/SKILL.md)**
+
+Seleciona entradas e saídas por setor e confere os motivos das mudanças.
+
+**[reservo-triplice](conteudo/textos/reservo-triplice/SKILL.md)**
+
+Dá nota e parecer por campo e explica cada correção nos textos da MALICE.
+
+**[reservo-estudos](conteudo/textos/reservo-estudos/SKILL.md)**
+
+Confere os três estudos por edição, a cobertura dos modelos e a comparação com o Hil.
+
+**[reservo-entrega](conteudo/textos/reservo-entrega/SKILL.md)**
+
+Consolida os resultados da edição, as pendências e a passagem para a pré-publicação.
 
 **[resumo-noticias](conteudo/textos/resumo-noticias/SKILL.md)**
 
@@ -322,6 +342,7 @@ trabalho**, onde o usuario liga e desliga cada um.
 | [Escrever post para redes sociais](fluxos/post-redes-sociais.md) | post ou legenda |
 | [Escrever e-mail profissional](fluxos/email-profissional.md) | e-mail ou mensagem formal |
 | [Resumir e organizar um texto](fluxos/resumir-e-organizar-texto.md) | resumo, topicos, lista de tarefas |
+| [Fila de notícias do Preparo Urbano](fluxos/fila-noticias-preparo-urbano.md) | conduzir ou retomar a fila do Reservo e conferir os testes a cada fechamento |
 | [Resumir notícia com fonte e data](fluxos/resumir-noticia.md) | resumo, manchete ou card de notícia checada |
 | [Escrever a desmistificação de uma notícia](fluxos/escrever-desmistificacao.md) | explicar o que um dado não quer dizer, sem alarme |
 | [Definir o que fazer na notícia](fluxos/definir-acoes-da-noticia.md) | ações práticas e técnicas a aplicar no texto |
